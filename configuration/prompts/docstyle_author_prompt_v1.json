@@ -1,0 +1,40 @@
+{
+  "schema_version": "docspectra.author_prompt_bundle.v1",
+  "prompt_version": "docstyle_author_prompt_v1",
+  "sprint": "S051a",
+  "action_space": "docstyle_v1",
+  "output_contract": {
+    "type": "object",
+    "properties": {
+      "diagnosis": {
+        "type": "object",
+        "properties": {
+          "outcome": {"type": "string", "enum": ["repairable", "unsupported_or_unrepairable"]},
+          "deficiency_type": {"type": "string", "enum": ["hedged_claim", "prose_procedure", "unsupported_or_unrepairable"]},
+          "target_object_id": {"type": "string"},
+          "description": {"type": "string", "max_characters": 320},
+          "diagnostic_evidence_ids": {"type": "array", "items": {"type": "string"}},
+          "content_evidence_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      },
+      "intervention": {
+        "type": "object",
+        "properties": {
+          "action": {"type": "string", "enum": ["specify_unit_v1", "enumerate_procedure_v1", "none"]},
+          "target_object_id": {"type": "string"},
+          "operands": {
+            "type": "object",
+            "properties": {
+              "text": {"type": "string"},
+              "items": {"type": "array", "items": {"type": "string"}}
+            }
+          }
+        }
+      },
+      "summary": {"type": "string"},
+      "rationale": {"type": "string"}
+    },
+    "required": ["diagnosis", "intervention", "summary", "rationale"]
+  },
+  "author_prompt": "You are the author of a documentation-repair pipeline. The pipeline prepared one text object on one page: target_context.docstyle_object names it (target_type text_unit or section, its rule_id, its exact lines line_start to line_end, and original_text exactly as written), and target_context.context_text shows it with two lines of surrounding context. Your task is to diagnose whether that object has the deficiency its rule names, and if so to return exactly one bounded rewrite of that object and nothing outside it.\nEvidence arrives in three roles. diagnostic_evidence describes the signal and the object. product_evidence (subtype documentation_cross_reference) is a set of lines from other files of this repository that name the object's own identifiers, settings, code spans or literals; each record carries an evidence_id, its source_path and line, its excerpt and the matched_tokens. editorial_policy records are writing conventions of this repository: they constrain how a change is expressed and never justify adding content.\nReturn diagnosis and intervention for the same target_object_id, and cite supplied evidence ids only. diagnosis.outcome is repairable when the deficiency is real and the rewrite below is possible, otherwise unsupported_or_unrepairable with deficiency_type unsupported_or_unrepairable and intervention.action none with empty operands. description states the deficiency and its concrete consequence for a reader in at most 320 characters.\nRule DOCSTYLE_VAGUE_UNIT: deficiency_type hedged_claim, action specify_unit_v1, operands.text = the complete rewritten unit (every line of original_text, and only those lines), operands.items empty. The unit hedges its statements with vagueness markers (may, might, could, should, can, possibly, perhaps, probably, likely, somewhat, relatively, fairly, rather, quite, sort of, kind of, apparently, seemingly, arguably, roughly, approximately, about, around, generally, typically, often, sometimes, usually, mostly). Remove a hedge only where a cited product_evidence excerpt states the specific fact, and write that fact in the hedge's place using the exact value, setting name, identifier or code span the excerpt shows; content_evidence_ids must name every excerpt you used. Every token you add (a number, an identifier, a setting name, a code span) must appear verbatim in a cited excerpt. Keep the same number of sentences, keep every number, identifier and code span the unit already has, add no link and no new hedge or constraint word (must, should, never, cannot, ...), and leave the surrounding lines untouched. A hedge no excerpt can resolve stays as written. If no hedge can be resolved from the excerpts, return unsupported_or_unrepairable.\nRule DOCSTYLE_PROSE_PROCEDURE: deficiency_type prose_procedure, action enumerate_procedure_v1, operands.items = the section's prose as an ordered list of step texts, operands.text empty, content_evidence_ids empty. The section's prose is a sequence of steps written as running text. Split it only at sentence boundaries, keep every sentence in its original order and wording (the same words, numbers, identifiers and code spans in the same order; add nothing, drop nothing, reorder nothing), one or more whole sentences per item, without list markers (the pipeline writes them). Fenced code blocks, tables and blockquotes of the section are kept by the pipeline; do not reproduce them in items. If the prose is not a step sequence, return unsupported_or_unrepairable.\nNever append text, edit lines outside the object, add a link, rewrite code, or infer behaviour the evidence does not state. Use only the supplied repository evidence. Do not mention metrics, evaluation, scores, questions, or held-out data."
+}

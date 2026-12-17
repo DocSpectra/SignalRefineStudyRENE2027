@@ -1,0 +1,113 @@
+{
+  "authoring-manifest": {
+    "conditions": [
+      "baseline",
+      "lightweight_only",
+      "lightweight_density"
+    ],
+    "experiment_id": "E-EXP-S061-argo-v1",
+    "schema_version": "docspectra.direct_exp1_authoring.v1",
+    "seeds": [
+      391960843
+    ],
+    "snapshots": [
+      {
+        "candidate_commit": "9db5ed19e06caf54abc13f098401abfebf82fd36",
+        "candidate_manifest_sha256": "2dac7abf48cd19ad336a5e677cf0827146be5130833d686de06dd88b2765281b",
+        "candidate_tree": "41d1a3f93007ae672af67717fd72729fdf398d01",
+        "condition": "baseline",
+        "execution_id": "E-EXP-S061-argo-v1-391960843-baseline",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "1dda6a2e7be04c85c2193c9455c953fb6be7d1bd",
+        "candidate_manifest_sha256": "5d26d70c2c3be992a14e8be9f6b8212938de2a7b076f54f8dc894611d3811a6e",
+        "candidate_tree": "f7d0b8150f35dd4f9049708901fb775f3907c617",
+        "condition": "lightweight_only",
+        "execution_id": "E-EXP-S061-argo-v1-391960843-lightweight_only",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "cf63cc510ec9b6e3e3992c682ffab1c5ce806e74",
+        "candidate_manifest_sha256": "5ea96080d0914db41cdb06fb90e38d4daa9fbd9642d1130fff50626e9053678c",
+        "candidate_tree": "b8dec2a09fcc73c9fb2d384c598801443b2db869",
+        "condition": "lightweight_density",
+        "execution_id": "E-EXP-S061-argo-v1-391960843-lightweight_density",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      }
+    ],
+    "source_commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+    "upstream": "exp1-direct/s064-fix-finding/argo/control/authoring/authoring-manifest.json",
+    "upstream_sha256": "6658e3ce425481efeadc2931f8f3315c63939a0b975455a8e83917afd1eda772"
+  },
+  "run-manifest": {
+    "change_budget": {
+      "author_prompt_bundle": "configs/prompts/exp3_author_prompt_v1.json",
+      "authoring_max_modified_lines": 500,
+      "authoring_max_rounds": 3,
+      "authoring_policy": "configs/authoring_policy_exp3_ollama.yaml",
+      "lane_max_candidates": {
+        "combined_per_lane": 20,
+        "single_lane": 60
+      },
+      "max_approved_patches": 60,
+      "max_attempts_per_task": 1,
+      "max_candidates": 200,
+      "max_input_tokens": 2400000,
+      "max_model_runtime_ms": 7200000,
+      "max_modified_lines_per_patch": 120,
+      "max_output_tokens": 480000,
+      "max_selected_candidates_per_condition": 200,
+      "max_total_tokens": 2880000,
+      "max_wall_seconds_per_condition": 10800,
+      "selection_config": "configs/selection_config_exp1b.yaml",
+      "token_budget": "configs/budgets/exp1b_condition.yaml",
+      "workflow_config_name": "exp3_argo_seed_{seed}.yaml"
+    },
+    "config_sha256": "ccfc87bc87e1fae9c89ce9bc6143481443dea9c4b34b598748b40964381ced72",
+    "experiment_id": "E-EXP-S061-argo-v1",
+    "lightweight_selection": "lightweight_density_midranks_v1",
+    "model": {
+      "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+      "name": "qwen3:14b",
+      "quantization": "Q4_K_M"
+    },
+    "retrieval_arena": {
+      "commit": "0015ea4236a47888f177e6e34df1778f1f363c8c",
+      "corpus_exclude_policy": "cikm_faq_pattern_v1",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+      "image": "sha256:f4dcc29937d072b8fc3bb0badfc4121cc653aa0cd207cbf488a531d3cab79a13",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s061_argo_image_receipt.json",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "providers": {
+        "flat": {
+          "answer_policy": "best_passage_v1",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_lexical_topk"
+        },
+        "graph": {
+          "answer_policy": "best_passage_v1",
+          "graph_expansion_hops": 1,
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_graph_ranked_expand",
+          "neighbor_budget": 2,
+          "seed_top_k": 3
+        }
+      },
+      "tree": "7ebeb298366eb6e161d0606a7bba34d63957e6d8"
+    },
+    "schema_version": "docspectra.direct_exp1_run.v1",
+    "source_commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+    "upstream": "exp1-direct/s064-fix-finding/argo/control/run-manifest.json",
+    "upstream_sha256": "c28355022459617904ae1720935b91f185264662eece90761f3ee25a7d3013af"
+  }
+}

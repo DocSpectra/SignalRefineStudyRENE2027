@@ -1,0 +1,30 @@
+schema_version: docspectra.authoring_policy.v1
+policy_name: docspectra-exp3-bounded-ollama-author-in-place
+policy_version: "1.0.0"
+adapter: personal_ollama_author
+prompt_bundle_version: exp3_author_prompt_v1
+action_space: in_place_v1
+author_prompt_file: prompts/exp3_author_prompt_v1.json
+max_rounds: 3
+max_modified_lines: 500
+allowed_patch_types:
+  - clarification
+  - default_value_documentation
+  - example_addition
+  - link_addition
+  - link_repair
+  - parameter_documentation
+  - workflow_guidance
+forbidden_claim_terms:
+  - graph score
+  - held-out
+  - increase specificity
+  - retrieval outcome
+author_prompt: spliced from author_prompt_file by load_authoring_policy (S027)
+editor_prompt: >-
+  Review the typed patch for evidence support, clarity, maintainability, scope,
+  unnecessary rewriting, style, overclaiming, and risk. Return only a typed
+  recommendation. Do not evaluate retrieval results or make a final decision.
+revision_prompt: >-
+  Answer one typed editor decision by revising, defending, or withdrawing the
+  patch. Use only supplied evidence and remain within the original scope.

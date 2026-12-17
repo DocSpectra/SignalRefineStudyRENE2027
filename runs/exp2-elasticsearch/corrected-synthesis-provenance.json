@@ -1,0 +1,88 @@
+{
+  "candidate_experiment_id": "E-EXP2-elasticsearch-historical-v1",
+  "entries": [
+    {
+      "arm": "retrieved_passages_v1",
+      "calls": 47,
+      "condition": "baseline",
+      "output_sha256": "45fb7cd33270da2136c5fbfc1d52ef9ad9d0e7b37b00bd5070f81c931cf5c06f",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": "d63aa3a2b4a020b7752afb16e219a15174720a5c6121acfc2319b6410bba649b",
+      "status": "completed"
+    },
+    {
+      "arm": "retrieved_passages_v1",
+      "calls": 47,
+      "condition": "combined",
+      "output_sha256": "509157fa64a8cd99bd1346bdb1c64fe0a0cf9b0cc1cc0ad4ab3fb70c7a7ad654",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": "53e3966a8147bdcd31ff245592a7847e8b41ca1fdc07d227972850eaec41c4ee",
+      "status": "completed"
+    },
+    {
+      "arm": "retrieved_passages_v1",
+      "calls": 47,
+      "condition": "lightweight_only",
+      "output_sha256": "1d0580bef50c1e0285eb304d0d0d957974f9465b3e647c83bc884a1ce370e6bf",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": "c1be0b59cb5b26e4ccf85ee6dfc8488d96c207cb584608aad6d426cc0a1e83a2",
+      "status": "completed"
+    },
+    {
+      "arm": "retrieved_passages_v1",
+      "calls": 47,
+      "condition": "structural_full",
+      "output_sha256": "ad4169b913797bc84cf907e395745cf8392e8aeb6f6dbb637bd27d1bee8c44e9",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": "d63aa3a2b4a020b7752afb16e219a15174720a5c6121acfc2319b6410bba649b",
+      "status": "completed"
+    },
+    {
+      "arm": "no_context_v1",
+      "calls": 47,
+      "condition": null,
+      "output_sha256": "4da27b5464d6496e15325cdd521af126592e4fb8fac1410851dfe976ca3aae64",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": null,
+      "status": "completed"
+    }
+  ],
+  "model_policy": {
+    "backend": "ollama",
+    "context_cache_bytes_per_request": 1000000000,
+    "context_window_tokens": 8192,
+    "endpoint": "http://127.0.0.1:11434",
+    "immutable_revision": true,
+    "max_attempts": 1,
+    "max_output_tokens": 256,
+    "metadata": {},
+    "model_name": "qwen3:14b",
+    "model_revision": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+    "model_weight_bytes": 10000000000,
+    "policy_id": "exp1d_qwen3_14b_synthesis",
+    "policy_sha256": "6c43c3d636eb86b56b495758c09331ed0367b1a10ce5b3b1999ed43f8235423d",
+    "policy_version": "1.0.0",
+    "precision": "quantized_int4",
+    "quantization": "Q4_K_M",
+    "requested_concurrency": 1,
+    "runtime_overhead_bytes": 1884901888,
+    "schema_version": "docspectra.model_policy.v1",
+    "seed": 391960843,
+    "temperature": 0.0,
+    "thinking": false,
+    "timeout_seconds": 300.0,
+    "top_p": 1.0
+  },
+  "prompt_bundle_sha256": "3c3d1e3a9df3be38c8bdd86fc97633fb62622a10a31850d474fa06463711fb0d",
+  "questions_sha256": "a3a4da80073f9b4328972d55c32354d0653f8b771e3f31c86479147416015b69"
+}

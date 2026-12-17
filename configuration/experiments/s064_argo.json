@@ -1,0 +1,88 @@
+{
+  "schema_version": "docspectra.exp1_argo_historical.v1",
+  "experiment_id": "E-EXP-S061-argo-v1",
+  "action_space": "in_place_v1",
+  "corpus_id": "argo_cd_docs",
+  "upstream_commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+  "upstream_tree": "983f8e2b0a989564919eb9f44503fedbfd291043",
+  "upstream_docs_tree": "ccf648d676ed76f865c1bd23c735bba05edbb5d7",
+  "source_package": "validation/exp1-argo-v2-20260905/output/source-package/1105bd24ece8d85aaaa9f2980d44033d5a69fa5015274f4f780137ecf6e7400d.tar",
+  "source_receipt": "validation/exp1-argo-v2-20260905/output/source-package/8061a6e9704a5b0b27914dd07a2e726ca10452658fd619ab29017cbb5a8f1a07.source.json",
+  "retained_evaluator_carrier": "validation/e-exp1-prelaunch-owner/carrier",
+  "retrieval_arena": {
+    "commit": "0015ea4236a47888f177e6e34df1778f1f363c8c",
+    "tree": "7ebeb298366eb6e161d0606a7bba34d63957e6d8",
+    "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+    "image": "sha256:f4dcc29937d072b8fc3bb0badfc4121cc653aa0cd207cbf488a531d3cab79a13",
+    "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+    "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s061_argo_image_receipt.json",
+    "providers": {
+      "flat": {
+        "name": "rag_lexical_topk",
+        "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+        "answer_policy": "best_passage_v1",
+        "max_context_chars_per_doc": 1500
+      },
+      "graph": {
+        "name": "rag_graph_ranked_expand",
+        "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+        "answer_policy": "best_passage_v1",
+        "max_context_chars_per_doc": 1500,
+        "graph_expansion_hops": 1,
+        "seed_top_k": 3,
+        "neighbor_budget": 2
+      }
+    },
+    "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+    "corpus_exclude_policy": "cikm_faq_pattern_v1"
+  },
+  "change_budget": {
+    "workflow_config_name": "s064_argo_seed_{seed}.yaml",
+    "selection_config": "configs/selection_config_exp1b.yaml",
+    "max_candidates": 200,
+    "max_selected_candidates_per_condition": 200,
+    "max_approved_patches": 60,
+    "max_modified_lines_per_patch": 120,
+    "authoring_policy": "configs/authoring_policy_exp3_s064_ollama.yaml",
+    "authoring_max_modified_lines": 500,
+    "authoring_max_rounds": 3,
+    "token_budget": "configs/budgets/exp1b_condition.yaml",
+    "max_input_tokens": 2400000,
+    "max_output_tokens": 480000,
+    "max_total_tokens": 2880000,
+    "max_model_runtime_ms": 7200000,
+    "max_attempts_per_task": 1,
+    "max_wall_seconds_per_condition": 10800,
+    "lane_max_candidates": {
+      "single_lane": 60,
+      "combined_per_lane": 20
+    },
+    "author_prompt_bundle": "configs/prompts/exp3_author_prompt_s064_v1.json"
+  },
+  "conditions": [
+    "baseline",
+    "lightweight_only",
+    "lightweight_density"
+  ],
+  "seeds": [
+    391960843
+  ],
+  "model": {
+    "name": "qwen3:14b",
+    "quantization": "Q4_K_M",
+    "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8"
+  },
+  "evaluation": {
+    "split_policy": "all_eligible_evaluator_only_v1",
+    "expected_counts": {
+      "development": 0,
+      "evaluator_only": 32,
+      "ineligible": 0
+    },
+    "interval_method": "descriptive_paired_no_interval_v1",
+    "confidence_interval": null,
+    "no_interval_reason": "single_support_group"
+  },
+  "campaign_deadline_seconds": 86400,
+  "lightweight_selection": "lightweight_density_midranks_v1"
+}

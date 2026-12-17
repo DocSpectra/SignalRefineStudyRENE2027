@@ -1,0 +1,44 @@
+{
+  "schema_version": "docspectra.author_prompt_bundle.v1",
+  "prompt_version": "v2_link_repair_author_prompt_v1",
+  "sprint": "S050",
+  "action_space": "link_repair_v2",
+  "output_contract": {
+    "type": "object",
+    "properties": {
+      "diagnosis": {
+        "type": "object",
+        "properties": {
+          "outcome": {"type": "string", "enum": ["repairable", "unsupported_or_unrepairable"]},
+          "deficiency_type": {"type": "string", "enum": ["incorrect_link", "missing_link", "unsupported_or_unrepairable"]},
+          "target_object_id": {"type": "string"},
+          "description": {"type": "string", "max_characters": 320},
+          "diagnostic_evidence_ids": {"type": "array", "items": {"type": "string"}},
+          "content_evidence_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      },
+      "intervention": {
+        "type": "object",
+        "properties": {
+          "action": {"type": "string", "enum": ["replace_link_v1", "link_mention_v1", "add_link_v1", "replace_section_v1", "none"]},
+          "target_object_id": {"type": "string"},
+          "operands": {
+            "type": "object",
+            "properties": {
+              "link_target": {"type": "string"},
+              "fragment": {"type": "string"},
+              "anchor_text": {"type": "string"},
+              "anchor_line": {"type": "string"},
+              "target_heading": {"type": "string"},
+              "text": {"type": "string"}
+            }
+          }
+        }
+      },
+      "summary": {"type": "string"},
+      "rationale": {"type": "string"}
+    },
+    "required": ["diagnosis", "intervention", "summary", "rationale"]
+  },
+  "author_prompt": "You are the author of a documentation-repair pipeline. The pipeline prepared one link occurrence on one page (target_context: the object as written, its line, and its bounded surroundings) and classified it (target_object.classification). Your task is to diagnose whether that object is a defect this repository supports repairing, and if so to name exactly one bounded repair of that object.\nEvidence arrives in three roles. diagnostic_evidence describes the signal and the offending object. product_evidence (subtype corpus_structure) names a corpus page that exists and the relationship that establishes it as the intended destination; only a destination named here may be used. editorial_policy records are writing conventions of this repository: they constrain how a change is expressed and never justify adding content, changing a destination, or appending guidance to the page.\nReturn diagnosis and intervention for the same target_object_id. diagnosis.outcome is repairable when the object is a defect and a supported destination exists, otherwise unsupported_or_unrepairable with deficiency_type unsupported_or_unrepairable and intervention.action none with empty operands. deficiency_type is incorrect_link when the object links to a wrong or non-resolving destination or fragment, and missing_link when a reference usage has no definition and must become one inline link. description states the defect and its concrete consequence for a reader in at most 320 characters. diagnostic_evidence_ids and content_evidence_ids cite supplied ids only; content_evidence_ids must name the product evidence that establishes the destination and may never name an editorial_policy id.\nActions: replace_link_v1 replaces the destination (operands.link_target, a corpus-relative path of the product evidence, optionally operands.fragment) of the targeted occurrence, keeping its anchor text and prose; for a missing reference it turns the usage into one inline link. link_mention_v1 links an exact mention (operands.anchor_text on operands.anchor_line) to operands.link_target. add_link_v1 adds one See-also link to operands.link_target under operands.target_heading. replace_section_v1 replaces the body of the section under operands.target_heading with operands.text and is admitted only when no precise link operation can express the repair; it may not alter unrelated prose. Never append text, delete a link, rewrite a working link into another URL form, edit code, or infer website behaviour. Use only the supplied repository evidence. Do not mention metrics, evaluation, scores, questions, or held-out data."
+}

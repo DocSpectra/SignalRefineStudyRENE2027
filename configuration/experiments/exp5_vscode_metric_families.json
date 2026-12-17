@@ -1,0 +1,244 @@
+{
+  "schema_version": "docspectra.exp2_corpus_historical.v1",
+  "experiment_id": "E-EXP5-vscode-metric-families-v1",
+  "corpus_id": "vscode_docs",
+  "upstream_commit": "136b836f6223f6931b717911efc3e0b7764f2fff",
+  "upstream_tree": "84512357a52f0eccf469d09570f833690d162ef3",
+  "upstream_docs_tree": "84512357a52f0eccf469d09570f833690d162ef3",
+  "corpus_identity": {
+    "source_id": "vscode_docs",
+    "upstream_repo": "https://github.com/microsoft/vscode-docs",
+    "upstream_branch": "main",
+    "docs_root": ".",
+    "corpus_root_mapping": {
+      "source": ".",
+      "export": "docs"
+    },
+    "faq_patterns": [
+      "*faq*"
+    ],
+    "locked_from": "cikm"
+  },
+  "source_derivation": {
+    "kind": "path_removal_v1",
+    "base_commit": "8f89278b1fbe4ee0b8a69cd6103f0668d569a9e1",
+    "base_docs_tree": "6aa56f66124cb6b32e531f6b7af48b0355009325",
+    "removed_paths": [
+      ".gitattributes"
+    ],
+    "rule": "lfs_filter_attributes_v1"
+  },
+  "retrieval_arena": {
+    "commit": "58274f0ab67fa51b0957df8b783c93446ace1d2b",
+    "tree": "2ced1a5a1ec4ddc7858c3451ef0b672b3e399aed",
+    "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+    "image": "sha256:e8f7ce0f4e87490146431057ab0495689082ea938bdf1635c65878fcfaf84015",
+    "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+    "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s023_image_receipt.json",
+    "providers": {
+      "flat": {
+        "name": "rag_lexical_topk",
+        "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+        "answer_policy": "best_passage_v1",
+        "max_context_chars_per_doc": 1500
+      },
+      "graph": {
+        "name": "rag_graph_ranked_expand",
+        "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+        "answer_policy": "best_passage_v1",
+        "max_context_chars_per_doc": 1500,
+        "graph_expansion_hops": 1,
+        "seed_top_k": 3,
+        "neighbor_budget": 2
+      }
+    },
+    "navigation": {
+      "seeds": [
+        391960843
+      ],
+      "conditions": [
+        "baseline",
+        "docstyle_only",
+        "docstyle_control",
+        "structural_only",
+        "structural_control"
+      ],
+      "provider": {
+        "name": "rag_llm_guided_search",
+        "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+        "answer_policy": "agent_answer_v1",
+        "max_context_chars_per_doc": 1500,
+        "model_policy": {
+          "backend": "ollama",
+          "model": "qwen3:14b",
+          "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+          "temperature": 0.2,
+          "top_p": 0.9,
+          "seed": 391960843,
+          "context_window_tokens": 8192,
+          "max_output_tokens": 1024,
+          "timeout_seconds": 300,
+          "max_attempts": 1,
+          "endpoint": "http://host.docker.internal:11434",
+          "thinking": false
+        },
+        "page_visit_budget": 8,
+        "model_call_budget": 12,
+        "page_char_limit": 12000
+      }
+    },
+    "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+    "corpus_exclude_policy": "cikm_faq_pattern_v2",
+    "search_navigation": {
+      "seeds": [
+        391960843
+      ],
+      "conditions": [
+        "baseline",
+        "docstyle_only",
+        "docstyle_control",
+        "structural_only",
+        "structural_control"
+      ],
+      "providers": {
+        "links": {
+          "name": "rag_repo_search_agent",
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "answer_policy": "agent_answer_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_policy": {
+            "backend": "ollama",
+            "model": "qwen3:14b",
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "temperature": 0.2,
+            "top_p": 0.9,
+            "seed": 391960843,
+            "context_window_tokens": 8192,
+            "max_output_tokens": 1024,
+            "timeout_seconds": 300,
+            "max_attempts": 1,
+            "endpoint": "http://host.docker.internal:11434",
+            "thinking": false
+          },
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "page_visit_budget": 8,
+          "model_call_budget": 12,
+          "page_char_limit": 12000,
+          "follow_links": true,
+          "landing_policy": "tokenised_content_words_v1"
+        },
+        "nolinks": {
+          "name": "rag_repo_search_agent_nolinks",
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "answer_policy": "agent_answer_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_policy": {
+            "backend": "ollama",
+            "model": "qwen3:14b",
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "temperature": 0.2,
+            "top_p": 0.9,
+            "seed": 391960843,
+            "context_window_tokens": 8192,
+            "max_output_tokens": 1024,
+            "timeout_seconds": 300,
+            "max_attempts": 1,
+            "endpoint": "http://host.docker.internal:11434",
+            "thinking": false
+          },
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "page_visit_budget": 8,
+          "model_call_budget": 12,
+          "page_char_limit": 12000,
+          "follow_links": false,
+          "landing_policy": "tokenised_content_words_v1"
+        }
+      }
+    }
+  },
+  "change_budget": {
+    "workflow_config_name": "exp5_vscode_{condition}_seed_{seed}.yaml",
+    "selection_config": "configs/selection_config_s051b.yaml",
+    "max_candidates": 270,
+    "max_selected_candidates_per_condition": 270,
+    "max_approved_patches": 200,
+    "max_modified_lines_per_patch": 120,
+    "authoring_max_modified_lines": 500,
+    "authoring_max_rounds": 2,
+    "token_budget": "configs/budgets/exp2l_condition.yaml",
+    "max_input_tokens": 2400000,
+    "max_output_tokens": 480000,
+    "max_total_tokens": 2880000,
+    "max_model_runtime_ms": 14400000,
+    "max_attempts_per_task": 1,
+    "max_wall_seconds_per_condition": 21600,
+    "lane_max_candidates": {
+      "docstyle": 100,
+      "structural": 200
+    },
+    "authoring_policies": {
+      "docstyle_only": "configs/authoring_policy_docstyle_ollama.yaml",
+      "docstyle_control": "configs/authoring_policy_docstyle_ollama.yaml",
+      "structural_only": "configs/authoring_policy_v2_ollama.yaml",
+      "structural_control": "configs/authoring_policy_v2_ollama.yaml"
+    },
+    "author_prompt_bundles": [
+      "configs/prompts/docstyle_author_prompt_v1.json",
+      "configs/prompts/v2_link_repair_author_prompt_v1.json"
+    ],
+    "rule_catalog": "configs/rule_catalog_s051.yaml",
+    "metric_config": "configs/metric_config_s051_full.yaml",
+    "lane_configs": {
+      "docstyle": "configs/lane_s051_docstyle.yaml",
+      "structural": "configs/lane_s051b_structural.yaml"
+    }
+  },
+  "selection_control": {
+    "rule": "seeded_random_lane_v2",
+    "frames": {
+      "docstyle_control": "rule_pool",
+      "structural_control": "corpus"
+    },
+    "applied_floor": 10
+  },
+  "conditions": [
+    "baseline",
+    "docstyle_only",
+    "docstyle_control",
+    "structural_only",
+    "structural_control"
+  ],
+  "seeds": [
+    391960843,
+    864949252,
+    1477285248
+  ],
+  "model": {
+    "name": "qwen3:14b",
+    "quantization": "Q4_K_M",
+    "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8"
+  },
+  "evaluation": {
+    "split_policy": "all_eligible_evaluator_only_v1",
+    "expected_counts": {
+      "development": 0,
+      "evaluator_only": 104,
+      "ineligible": 0
+    },
+    "interval_method": "descriptive_paired_no_interval_v1",
+    "confidence_interval": null,
+    "no_interval_reason": "single_support_group"
+  },
+  "campaign_deadline_seconds": 86400,
+  "refinement_policy": "v2",
+  "editorial_policy_globs": [
+    ".github/**",
+    ".github/instructions/*.instructions.md",
+    ".github/skills/**",
+    "CONTRIBUTING.md"
+  ]
+}

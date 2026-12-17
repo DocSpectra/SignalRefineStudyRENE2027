@@ -1,0 +1,19 @@
+schema_version: docspectra.observability_budget_policy.v1
+policy_id: exp1d_synthesis_call_budget_v1
+policy_version: "1.0.0"
+# Per-call admission for the S031 synthesis stage: one prompt inside the
+# 8192-token context window, 256 output tokens, one attempt, one 300 s call.
+# The per-slot budget (32 calls, 1 800 000 ms model runtime, 2 700 s wall)
+# is enforced by direct_exp1_synthesis.py.
+max_input_tokens: 8192
+max_output_tokens: 256
+max_total_tokens: 8448
+max_estimated_cost_usd: 0.0
+max_model_runtime_ms: 300000.0
+max_attempts_per_task: 1
+input_cost_per_million_usd:
+  ollama: 0.0
+  deterministic_stub: 0.0
+output_cost_per_million_usd:
+  ollama: 0.0
+  deterministic_stub: 0.0

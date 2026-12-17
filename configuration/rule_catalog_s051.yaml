@@ -1,0 +1,87 @@
+# S051: the metric families as refinement signals. A new catalog bound only by
+# the E-EXP5-* experiment configs; configs/rule_catalog.yaml 1.0.0 and every
+# historical configuration are untouched. Thresholds are engineering
+# boundaries derived in the S051 record (paper Tables 1, 9, 14, 15), never
+# tuned against a channel result. DOCSTYLE_UNCONSTRAINED_PROCEDURE is
+# deliberately absent (its observation would need a constraint marker added,
+# which the action invariant forbids; S051 prompt review 1 B3).
+schema_version: docspectra.rule_catalog.v1
+catalog_name: docspectra-s051-rules
+catalog_version: "1.0.0"
+rules:
+  - rule_id: DOCSTYLE_PROSE_PROCEDURE
+    rule_version: "1.0.0"
+    signal_family: docstyle
+    finding_type: PROSE_PROCEDURE
+    target_type: section
+    description: A section of at least 60 words with no list item whose sentences are at least 30 percent imperative (lexical, per sentence).
+    source_basis: engineering
+    enabled: true
+    conditions:
+      word_count:
+        gte: 60
+      list_item_count:
+        eq: 0
+      imperative_ratio_lexical:
+        gte: 0.3
+    severity_function:
+      type: metric_rank
+      value: medium
+      metric: imperative_ratio_lexical
+      direction: higher_is_worse
+      tie_breaker: word_count
+    rationale: The section reads as a step sequence written in prose; an ordered list would make the procedure explicit.
+  - rule_id: DOCSTYLE_UNGROUNDED_UNIT
+    rule_version: "1.0.0"
+    signal_family: docstyle
+    finding_type: UNGROUNDED_UNIT
+    target_type: text_unit
+    description: A text unit of at least 40 words whose lexical pronoun density is at least 40 per 1000 words (about 1.6 times the paper's HIL value, Table 9).
+    source_basis: engineering
+    enabled: true
+    conditions:
+      word_count:
+        gte: 40
+      pronoun_density_lexical:
+        gte: 40
+    severity_function:
+      type: metric_rank
+      value: medium
+      metric: pronoun_density_lexical
+      direction: higher_is_worse
+    rationale: The unit refers to its subjects mostly by pronoun; a reader may not recover what is being described.
+  - rule_id: DOCSTYLE_VAGUE_UNIT
+    rule_version: "1.0.0"
+    signal_family: docstyle
+    finding_type: VAGUE_UNIT
+    target_type: text_unit
+    description: A text unit of at least 40 words carrying at least two vagueness markers (Appendix B catalog; about 2.9 times the GitHub-docs median of Table 14 at 40 words).
+    source_basis: engineering
+    enabled: true
+    conditions:
+      word_count:
+        gte: 40
+      vagueness_count:
+        gte: 2
+    severity_function:
+      type: metric_rank
+      value: medium
+      metric: vagueness_count
+      direction: higher_is_worse
+      tie_breaker: vagueness_density
+    rationale: The unit hedges its statements with several vagueness markers; the hedged claims may be specifiable from repository evidence.
+  - rule_id: STRUCT_BROKEN_LINK_CLUSTER
+    rule_version: "1.0.0"
+    signal_family: structural
+    finding_type: BROKEN_LINK_CLUSTER
+    target_type: page
+    description: The page carries at least one link occurrence the fragment-aware diagnosis classifies as missing_reference, relative_missing or anchor_missing.
+    source_basis: engineering
+    enabled: true
+    conditions:
+      broken_link_count_v2:
+        gte: 1
+    severity_function:
+      type: constant
+      value: high
+    rationale: Deterministic link diagnosis found an internal link occurrence with no supported repository destination or anchor.

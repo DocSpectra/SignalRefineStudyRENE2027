@@ -1,0 +1,605 @@
+{
+  "argo": {
+    "candidates": [
+      {
+        "arm": "baseline",
+        "authored_candidate_commit": "9db5ed19e06caf54abc13f098401abfebf82fd36",
+        "authored_candidate_tree": "41d1a3f93007ae672af67717fd72729fdf398d01",
+        "docs_root": "docs",
+        "execution_id": "E-EXP-S061-argo-v1-391960843-baseline",
+        "export_commit": "7eb60570a34283454a938b6374ac225210a0f209",
+        "export_tree": "065c776f6befe403c493b5e4c2f2ae23aed02cf1"
+      },
+      {
+        "arm": "lightweight_only",
+        "authored_candidate_commit": "3d8e8a24ea79f7261baa11920ca49266a9300693",
+        "authored_candidate_tree": "87da85fe51795f9470d2be27f251753818e78ed3",
+        "docs_root": "docs",
+        "execution_id": "E-EXP-S061-argo-v1-391960843-lightweight_only",
+        "export_commit": "bad36bd597a369b4958653ea109bfb5c706dad6e",
+        "export_tree": "2ce966199c26e804bb4c42daa16c211226850bec"
+      },
+      {
+        "arm": "lightweight_density",
+        "authored_candidate_commit": "66e6013b5b9c8b8b7b47f0226bd8310e398a9351",
+        "authored_candidate_tree": "294ef8445caec6b1f61d44299c517689c768856c",
+        "docs_root": "docs",
+        "execution_id": "E-EXP-S061-argo-v1-391960843-lightweight_density",
+        "export_commit": "e989042862fa1401977383cae1a4b825f368386a",
+        "export_tree": "8dc6f1a9c68caaf197bcb1f83a0ac59ee8fc1869"
+      }
+    ],
+    "cells": [
+      {
+        "arm": "baseline",
+        "candidate": {
+          "commit": "7eb60570a34283454a938b6374ac225210a0f209",
+          "tree": "065c776f6befe403c493b5e4c2f2ae23aed02cf1"
+        },
+        "config_sha256": "9dc6954452908635dc583b12bb8b8aa02f1301a6a7c4ef00c860fa48e1a0c6ef",
+        "exclude_policy": "cikm_faq_pattern_v1",
+        "excluded_document_ids": [
+          "developer_guide_faq__86404b9d",
+          "faq__1021b2da"
+        ],
+        "execution_id": "E-EXP-S061-argo-v1-391960843-baseline",
+        "faq_patterns": null,
+        "mode": "links",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "a07d295f25d778eb6a538152197b79fcef345dce78c9fba67da72b236a3ea16d",
+        "provider": "rag_repo_search_agent",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": true,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 32,
+        "questions_sha256": "e44bdbee7034a5fadfd183713d6764bba807c282451053390163c3d045b28402"
+      },
+      {
+        "arm": "baseline",
+        "candidate": {
+          "commit": "7eb60570a34283454a938b6374ac225210a0f209",
+          "tree": "065c776f6befe403c493b5e4c2f2ae23aed02cf1"
+        },
+        "config_sha256": "73a9a904a4f7ca936b841589252ac53fe9c125b2d5e888d739d3fcb44f6f4d89",
+        "exclude_policy": "cikm_faq_pattern_v1",
+        "excluded_document_ids": [
+          "developer_guide_faq__86404b9d",
+          "faq__1021b2da"
+        ],
+        "execution_id": "E-EXP-S061-argo-v1-391960843-baseline",
+        "faq_patterns": null,
+        "mode": "nolinks",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "6257d2e3f1ffd1e95fefa21e4b5e4b9dcf92b40f8b1f4c583030b216166158d2",
+        "provider": "rag_repo_search_agent_nolinks",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": false,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent_nolinks",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 32,
+        "questions_sha256": "e44bdbee7034a5fadfd183713d6764bba807c282451053390163c3d045b28402"
+      },
+      {
+        "arm": "lightweight_only",
+        "candidate": {
+          "commit": "bad36bd597a369b4958653ea109bfb5c706dad6e",
+          "tree": "2ce966199c26e804bb4c42daa16c211226850bec"
+        },
+        "config_sha256": "82443f646b371ea477d738fbbb02f1b532aeab1e660aa874f460035597af909f",
+        "exclude_policy": "cikm_faq_pattern_v1",
+        "excluded_document_ids": [
+          "developer_guide_faq__86404b9d",
+          "faq__1021b2da"
+        ],
+        "execution_id": "E-EXP-S061-argo-v1-391960843-lightweight_only",
+        "faq_patterns": null,
+        "mode": "links",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "4222f91830559f445b9b97ac8a4c522d51acf46fb6c5a5131c02a4ea5d30cce2",
+        "provider": "rag_repo_search_agent",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": true,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 32,
+        "questions_sha256": "e44bdbee7034a5fadfd183713d6764bba807c282451053390163c3d045b28402"
+      },
+      {
+        "arm": "lightweight_only",
+        "candidate": {
+          "commit": "bad36bd597a369b4958653ea109bfb5c706dad6e",
+          "tree": "2ce966199c26e804bb4c42daa16c211226850bec"
+        },
+        "config_sha256": "3ef7869e4017208da90878fae4941fe9166d26ad51cb764d3231e674dc50a9c6",
+        "exclude_policy": "cikm_faq_pattern_v1",
+        "excluded_document_ids": [
+          "developer_guide_faq__86404b9d",
+          "faq__1021b2da"
+        ],
+        "execution_id": "E-EXP-S061-argo-v1-391960843-lightweight_only",
+        "faq_patterns": null,
+        "mode": "nolinks",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "8c172ae42c13ef4830d9bd6fba37afbec78ed12e2587f6a1a13edb74ba6724b8",
+        "provider": "rag_repo_search_agent_nolinks",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": false,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent_nolinks",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 32,
+        "questions_sha256": "e44bdbee7034a5fadfd183713d6764bba807c282451053390163c3d045b28402"
+      },
+      {
+        "arm": "lightweight_density",
+        "candidate": {
+          "commit": "e989042862fa1401977383cae1a4b825f368386a",
+          "tree": "8dc6f1a9c68caaf197bcb1f83a0ac59ee8fc1869"
+        },
+        "config_sha256": "fcdddc7fdac31b4df3f4a02584a180019f2d68c7caddd0436c0c0c84d8a430fa",
+        "exclude_policy": "cikm_faq_pattern_v1",
+        "excluded_document_ids": [
+          "developer_guide_faq__86404b9d",
+          "faq__1021b2da"
+        ],
+        "execution_id": "E-EXP-S061-argo-v1-391960843-lightweight_density",
+        "faq_patterns": null,
+        "mode": "links",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "642a436080387ff069a217d3f739b7fab35cb23b9164dfe4be92af3654e3e212",
+        "provider": "rag_repo_search_agent",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": true,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 32,
+        "questions_sha256": "e44bdbee7034a5fadfd183713d6764bba807c282451053390163c3d045b28402"
+      },
+      {
+        "arm": "lightweight_density",
+        "candidate": {
+          "commit": "e989042862fa1401977383cae1a4b825f368386a",
+          "tree": "8dc6f1a9c68caaf197bcb1f83a0ac59ee8fc1869"
+        },
+        "config_sha256": "027dba03dc3a5678f4cc5d206d795bd07facf335d9b405d6d3440383055dda3c",
+        "exclude_policy": "cikm_faq_pattern_v1",
+        "excluded_document_ids": [
+          "developer_guide_faq__86404b9d",
+          "faq__1021b2da"
+        ],
+        "execution_id": "E-EXP-S061-argo-v1-391960843-lightweight_density",
+        "faq_patterns": null,
+        "mode": "nolinks",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "8901855210597ae0aa1223385310adbd530034fb73c0eb26aaee1b426b3bdabe",
+        "provider": "rag_repo_search_agent_nolinks",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": false,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent_nolinks",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 32,
+        "questions_sha256": "e44bdbee7034a5fadfd183713d6764bba807c282451053390163c3d045b28402"
+      }
+    ],
+    "config_sha256": "fbbab14e18c4360c88a8707e1e39bc05ffb1273afdb183fe11a9801610b4088e",
+    "frozen_judge_files": {
+      "held_out_support_records.jsonl": "e809e13e9d72998d9c1303e0c41790f8748190f0cc971b81b3331b596882e85a",
+      "questions.json": "f675b917e3a372e947457a92d13c200e63a3ed6fc565b4f8865f17fdacac54f1",
+      "support.json": "1b5022194ae08f978985de0a76bb0e77e6cf699d2af4e884e8962ccbc4f1ec2f"
+    },
+    "image_receipt": {
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": {
+        "reference": "sha256:4fe5dbad38c2f8b6b57e069a2f6401a4ce30046def5761d702c77de4ce2679ae",
+        "tag": "retrieval-arena/verification:s046b"
+      },
+      "platform": "linux/amd64",
+      "receipt_sha256": "7d6b2f7b11c61b6b9b2c874761fd9cb52f1106f4ab53f168d9efd76d2167ad40",
+      "schema_version": "retrieval_arena.verification_image_receipt.v2",
+      "source_commit": "2f5f6b87efb38de6c9ac486a615664b35b9702fe",
+      "source_tree": "6dacbe431e4edf1663a45ce679890bc97ba3adbb"
+    },
+    "plan_sha256": "0f3282153768dd02c6d8e7fdf9190171e5857411f0baa648ad8196bb5e88f93b",
+    "request_manifest_sha256": "8d58ff3906a607fd529f4c587124d3013e304ec3befc9cf562a1be2bd87fb911",
+    "source_commit": "f8707f822736352ae557a2a3bd6589666b88402b"
+  },
+  "vscode": {
+    "candidates": [
+      {
+        "arm": "baseline",
+        "authored_candidate_commit": "beae4b074884d86be02506037d33a961489559a5",
+        "authored_candidate_tree": "e80129c46d89282de09990d4efaaf3c37b6306b9",
+        "docs_root": "docs",
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-baseline",
+        "export_commit": "7f5dcd945517805373378296dac78b2143038b0a",
+        "export_tree": "78bc8573020aff278c693f21ce3d5cebdf091d61"
+      },
+      {
+        "arm": "lightweight_only",
+        "authored_candidate_commit": "9d2491513aa1f5d2c04ea0b91f78688de345f8f0",
+        "authored_candidate_tree": "1fc76b2124d9e54fa907d8409290728aa6d495b7",
+        "docs_root": "docs",
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-lightweight_only",
+        "export_commit": "1670c2a5ec3a4eac3fcec6bbd785f07482f81662",
+        "export_tree": "c8c2c2ddab9b6076a4abca2eb66b0c150520b1af"
+      },
+      {
+        "arm": "lightweight_density",
+        "authored_candidate_commit": "b0f21e066da9f3f6db3be210393cdd316ba95b5d",
+        "authored_candidate_tree": "ae7cdcfde78e2a8fae6abe0dcde4b026110ad7dc",
+        "docs_root": "docs",
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-lightweight_density",
+        "export_commit": "e69b6f7bf51aa893402beae2beddb6dbfe9299e2",
+        "export_tree": "775cef40e56773c8f66374ee9a6f7d03aad305a2"
+      }
+    ],
+    "cells": [
+      {
+        "arm": "baseline",
+        "candidate": {
+          "commit": "7f5dcd945517805373378296dac78b2143038b0a",
+          "tree": "78bc8573020aff278c693f21ce3d5cebdf091d61"
+        },
+        "config_sha256": "34de586dc3bfb385afd7a341b0a31b40890c191c3eb57d025b894c401c340a79",
+        "exclude_policy": "cikm_faq_pattern_v2",
+        "excluded_document_ids": [
+          "docs_copilot_faq__542bdf87",
+          "docs_cpp_faq_cpp__b0db1523",
+          "docs_csharp_cs_dev_kit_faq__2be24436",
+          "docs_devcontainers_faq__8dba717b",
+          "docs_intelligentapps_faq__3c9f9eae",
+          "docs_java_java_faq__49059dbb",
+          "docs_remote_faq__22334c38",
+          "docs_sourcecontrol_faq__23e6196a",
+          "docs_supporting_faq__997b9fd9"
+        ],
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-baseline",
+        "faq_patterns": [
+          "*faq*"
+        ],
+        "mode": "nolinks",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "6e03cf9f0e3f362b10f8ba92f0d2cfd7ad861570f3204c29a9178419c7558d12",
+        "provider": "rag_repo_search_agent_nolinks",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": false,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent_nolinks",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 104,
+        "questions_sha256": "3f59b389ed87d7f23e3c4be065ba67f7776fbaf53aa90ea79a2ed8cac01103c5"
+      },
+      {
+        "arm": "lightweight_only",
+        "candidate": {
+          "commit": "1670c2a5ec3a4eac3fcec6bbd785f07482f81662",
+          "tree": "c8c2c2ddab9b6076a4abca2eb66b0c150520b1af"
+        },
+        "config_sha256": "62bc4d53e4f1879d7a40405a946ba2a837792fa6f059bc60bfa7f3a74e31cbb5",
+        "exclude_policy": "cikm_faq_pattern_v2",
+        "excluded_document_ids": [
+          "docs_copilot_faq__542bdf87",
+          "docs_cpp_faq_cpp__b0db1523",
+          "docs_csharp_cs_dev_kit_faq__2be24436",
+          "docs_devcontainers_faq__8dba717b",
+          "docs_intelligentapps_faq__3c9f9eae",
+          "docs_java_java_faq__49059dbb",
+          "docs_remote_faq__22334c38",
+          "docs_sourcecontrol_faq__23e6196a",
+          "docs_supporting_faq__997b9fd9"
+        ],
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-lightweight_only",
+        "faq_patterns": [
+          "*faq*"
+        ],
+        "mode": "nolinks",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "c3f86a14eb6c55fcd6ca7caad81fe769ea42a0f01f3c6143fb21166a36214bcb",
+        "provider": "rag_repo_search_agent_nolinks",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": false,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent_nolinks",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 104,
+        "questions_sha256": "3f59b389ed87d7f23e3c4be065ba67f7776fbaf53aa90ea79a2ed8cac01103c5"
+      },
+      {
+        "arm": "lightweight_density",
+        "candidate": {
+          "commit": "e69b6f7bf51aa893402beae2beddb6dbfe9299e2",
+          "tree": "775cef40e56773c8f66374ee9a6f7d03aad305a2"
+        },
+        "config_sha256": "cb69a0c0ee6c870b31819ad499f26b39071c50ea3abf486a170562fde4bd9f05",
+        "exclude_policy": "cikm_faq_pattern_v2",
+        "excluded_document_ids": [
+          "docs_copilot_faq__542bdf87",
+          "docs_cpp_faq_cpp__b0db1523",
+          "docs_csharp_cs_dev_kit_faq__2be24436",
+          "docs_devcontainers_faq__8dba717b",
+          "docs_intelligentapps_faq__3c9f9eae",
+          "docs_java_java_faq__49059dbb",
+          "docs_remote_faq__22334c38",
+          "docs_sourcecontrol_faq__23e6196a",
+          "docs_supporting_faq__997b9fd9"
+        ],
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-lightweight_density",
+        "faq_patterns": [
+          "*faq*"
+        ],
+        "mode": "nolinks",
+        "operation": "candidate-retrieve",
+        "operator_request_sha256": "ed0e3d6a66abb5aedccfcd15b3034b22c372673d9c350daefbd05dfc98c9f342",
+        "provider": "rag_repo_search_agent_nolinks",
+        "provider_config": {
+          "answer_policy": "agent_answer_v1",
+          "follow_links": false,
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "landing_policy": "tokenised_content_words_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_repo_search_agent_nolinks",
+          "network": "host_model_alias",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8,
+          "platform": "linux/amd64",
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "top_k": 5
+        },
+        "questions": 104,
+        "questions_sha256": "3f59b389ed87d7f23e3c4be065ba67f7776fbaf53aa90ea79a2ed8cac01103c5"
+      }
+    ],
+    "config_sha256": "c8b70ff727cf043201e466548bdbed8ffadd17af8eb5292c9980eaa8f5f78375",
+    "frozen_judge_files": {
+      "held_out_support_records.jsonl": "f6d094d1cb1557d05df16562ecea00121c0fc2519e19b803d8f03188a7b770f7",
+      "questions.json": "5dcc28c103cf52a8471409c75532513ec08fad0c02cbc072f822b3aff27a1726",
+      "support.json": "09eca51fba82125b493cbe72d3a13dd68d1f031f6adce700dfe237cb3d97c5a2"
+    },
+    "image_receipt": {
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": {
+        "reference": "sha256:e8f7ce0f4e87490146431057ab0495689082ea938bdf1635c65878fcfaf84015",
+        "tag": "retrieval-arena/verification:s023"
+      },
+      "platform": "linux/amd64",
+      "receipt_sha256": "db0c700a199c6283da23d67cd22eae9777e47aeaf8b75b39352c2a2742aa0ed9",
+      "schema_version": "retrieval_arena.verification_image_receipt.v2",
+      "source_commit": "58274f0ab67fa51b0957df8b783c93446ace1d2b",
+      "source_tree": "2ced1a5a1ec4ddc7858c3451ef0b672b3e399aed"
+    },
+    "plan_sha256": "6380bed0c3db18ef44872742a33dc4e5b76009242fc02d0888c99a258355b6e2",
+    "request_manifest_sha256": "3d8670dc37b35dad6a8e100c6938cf4036df6c4d61aad938e2b379d50458091a",
+    "source_commit": "136b836f6223f6931b717911efc3e0b7764f2fff"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "authoring-manifest": {
+    "conditions": [
+      "baseline",
+      "lightweight_only",
+      "lightweight_density"
+    ],
+    "experiment_id": "E-EXP-S061-vscode-v1",
+    "schema_version": "docspectra.direct_exp1_authoring.v1",
+    "seeds": [
+      391960843
+    ],
+    "snapshots": [
+      {
+        "candidate_commit": "beae4b074884d86be02506037d33a961489559a5",
+        "candidate_manifest_sha256": "6d835cb1024bf3b749685dbff5e4c7c1deec5ffd3fff71bc2a3148aec3cb9069",
+        "candidate_tree": "e80129c46d89282de09990d4efaaf3c37b6306b9",
+        "condition": "baseline",
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-baseline",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "3fd1088123dd5a1de44fe8c9c935b16331eab929",
+        "candidate_manifest_sha256": "efbf256f4e189b7361cc62ebfc4da7ca4dc882996b131628775608caf17578a9",
+        "candidate_tree": "05d00fe43d0dedbc3f8da5030a5aca873a7c4a81",
+        "condition": "lightweight_only",
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-lightweight_only",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "61ef3e17072d77352dc40b121ccd897ddf1f2dad",
+        "candidate_manifest_sha256": "d89cf189c0a245fa3556cd5c40fca8e9729801c9ab12c4ce6f7bb1732b1baf81",
+        "candidate_tree": "076b9204ebbb35012e0a29a9f1bb28bcfc23b201",
+        "condition": "lightweight_density",
+        "execution_id": "E-EXP-S061-vscode-v1-391960843-lightweight_density",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      }
+    ],
+    "source_commit": "136b836f6223f6931b717911efc3e0b7764f2fff",
+    "upstream": "exp1-direct/s064-fix-finding/vscode/imperative/authoring/authoring-manifest.json",
+    "upstream_sha256": "90e602986b0ed6bf70a8234b2eed5b2ad84ab3c98f98b45c98048d1e6899ee3d"
+  },
+  "run-manifest": {
+    "change_budget": {
+      "author_prompt_bundle": "configs/prompts/exp3_author_prompt_s064_v1.json",
+      "authoring_max_modified_lines": 500,
+      "authoring_max_rounds": 3,
+      "authoring_policy": "configs/authoring_policy_exp3_s064_ollama.yaml",
+      "lane_max_candidates": {
+        "combined_per_lane": 20,
+        "single_lane": 60
+      },
+      "max_approved_patches": 60,
+      "max_attempts_per_task": 1,
+      "max_candidates": 200,
+      "max_input_tokens": 2400000,
+      "max_model_runtime_ms": 7200000,
+      "max_modified_lines_per_patch": 120,
+      "max_output_tokens": 480000,
+      "max_selected_candidates_per_condition": 200,
+      "max_total_tokens": 2880000,
+      "max_wall_seconds_per_condition": 10800,
+      "selection_config": "configs/selection_config_exp1b.yaml",
+      "token_budget": "configs/budgets/exp1b_condition.yaml",
+      "workflow_config_name": "s064_vscode_seed_{seed}.yaml"
+    },
+    "config_sha256": "67a9a66f5fd680ba8b1720eb0f588415f3b6e3cb6c754865507895de59904d47",
+    "experiment_id": "E-EXP-S061-vscode-v1",
+    "lightweight_selection": "lightweight_density_midranks_v1",
+    "model": {
+      "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+      "name": "qwen3:14b",
+      "quantization": "Q4_K_M"
+    },
+    "retrieval_arena": {
+      "commit": "58274f0ab67fa51b0957df8b783c93446ace1d2b",
+      "corpus_exclude_policy": "cikm_faq_pattern_v2",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+      "image": "sha256:e8f7ce0f4e87490146431057ab0495689082ea938bdf1635c65878fcfaf84015",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s023_image_receipt.json",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "providers": {
+        "flat": {
+          "answer_policy": "best_passage_v1",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_lexical_topk"
+        },
+        "graph": {
+          "answer_policy": "best_passage_v1",
+          "graph_expansion_hops": 1,
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_graph_ranked_expand",
+          "neighbor_budget": 2,
+          "seed_top_k": 3
+        }
+      },
+      "search_navigation": {
+        "conditions": [
+          "baseline",
+          "lightweight_only",
+          "lightweight_density"
+        ],
+        "providers": {
+          "links": {
+            "answer_policy": "agent_answer_v1",
+            "follow_links": true,
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+            "landing_policy": "tokenised_content_words_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_call_budget": 12,
+            "model_policy": {
+              "backend": "ollama",
+              "context_window_tokens": 8192,
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "endpoint": "http://host.docker.internal:11434",
+              "max_attempts": 1,
+              "max_output_tokens": 1024,
+              "model": "qwen3:14b",
+              "seed": 391960843,
+              "temperature": 0.2,
+              "thinking": false,
+              "timeout_seconds": 300,
+              "top_p": 0.9
+            },
+            "name": "rag_repo_search_agent",
+            "page_char_limit": 12000,
+            "page_visit_budget": 8,
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3
+          }
+        },
+        "seeds": [
+          391960843
+        ]
+      },
+      "tree": "2ced1a5a1ec4ddc7858c3451ef0b672b3e399aed"
+    },
+    "schema_version": "docspectra.direct_exp1_run.v1",
+    "source_commit": "136b836f6223f6931b717911efc3e0b7764f2fff",
+    "source_derivation": {
+      "base_commit": "8f89278b1fbe4ee0b8a69cd6103f0668d569a9e1",
+      "base_docs_tree": "6aa56f66124cb6b32e531f6b7af48b0355009325",
+      "derived_commit": "136b836f6223f6931b717911efc3e0b7764f2fff",
+      "derived_docs_tree": "84512357a52f0eccf469d09570f833690d162ef3",
+      "derived_tree": "84512357a52f0eccf469d09570f833690d162ef3",
+      "kind": "path_removal_v1",
+      "removed_paths": [
+        ".gitattributes"
+      ],
+      "rule": "lfs_filter_attributes_v1",
+      "verification": "git_diff_name_status_exact"
+    },
+    "upstream": "exp1-direct/s064-fix-finding/vscode/imperative/run-manifest.json",
+    "upstream_sha256": "096b0b4b5bd797cf19fc9fa0a3677b58934072cc41366dbcf5c80fc41b570df0"
+  }
+}

@@ -1,0 +1,1847 @@
+{
+  "campaigns": {
+    "EXP-2-elasticsearch": {
+      "calls": 235,
+      "cells": [
+        {
+          "changed_answers": 36,
+          "condition": "baseline",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.25118297587463173,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.24216152503421695,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 36,
+          "condition": "baseline",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8603384976691388,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8585394798441136,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 38,
+          "condition": "combined",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.25089239117823486,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.2418813663778676,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 38,
+          "condition": "combined",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8599848201934327,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8584291732057612,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 38,
+          "condition": "lightweight_only",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.2500169677397238,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.24176858949616445,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 38,
+          "condition": "lightweight_only",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8600034865927189,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.858653871302909,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 37,
+          "condition": "structural_full",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.25075423146560705,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.24186836311079676,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 37,
+          "condition": "structural_full",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8599350794832757,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8585130331364084,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 46,
+          "condition": "no_context",
+          "context_policy": "no_context_v1",
+          "corrected": 0.23703840180536517,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.2134196957350138,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 46,
+          "condition": "no_context",
+          "context_policy": "no_context_v1",
+          "corrected": 0.8578455080377295,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8551120187373872,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        }
+      ],
+      "cells_executed": 5,
+      "contrasts": [
+        {
+          "change_on_common": -0.014597255229936629,
+          "common_pairs": 47,
+          "condition": "baseline",
+          "corrected": {
+            "losses": 21,
+            "mean": 0.014144574069266535,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "corrected_on_common": 0.014144574069266535,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.028741829299203162,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "original_on_common": 0.028741829299203162,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0009344714753171231,
+          "common_pairs": 47,
+          "condition": "baseline",
+          "corrected": {
+            "losses": 22,
+            "mean": 0.0024929896314093408,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 25
+          },
+          "corrected_on_common": 0.0024929896314093408,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 20,
+            "mean": 0.0034274611067264637,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 27
+          },
+          "original_on_common": 0.0034274611067264637,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.014607681269984128,
+          "common_pairs": 47,
+          "condition": "combined",
+          "corrected": {
+            "losses": 21,
+            "mean": 0.013853989372869696,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "corrected_on_common": 0.013853989372869696,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.028461670642853824,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "original_on_common": 0.028461670642853824,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0011778423126707685,
+          "common_pairs": 47,
+          "condition": "combined",
+          "corrected": {
+            "losses": 23,
+            "mean": 0.002139312155703281,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 24
+          },
+          "corrected_on_common": 0.002139312155703281,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.0033171544683740493,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 26
+          },
+          "original_on_common": 0.0033171544683740493,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -1.0426040047499145e-05,
+          "common_pairs": 47,
+          "condition": "combined",
+          "corrected": {
+            "losses": 1,
+            "mean": -0.0002905846963968401,
+            "pairs": 47,
+            "ties": 44,
+            "wins": 2
+          },
+          "corrected_on_common": -0.0002905846963968401,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 4,
+            "mean": -0.00028015865634934095,
+            "pairs": 47,
+            "ties": 39,
+            "wins": 4
+          },
+          "original_on_common": -0.00028015865634934095,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.00024337083735364548,
+          "common_pairs": 47,
+          "condition": "combined",
+          "corrected": {
+            "losses": 2,
+            "mean": -0.0003536774757060599,
+            "pairs": 47,
+            "ties": 43,
+            "wins": 2
+          },
+          "corrected_on_common": -0.0003536774757060599,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 6,
+            "mean": -0.0001103066383524144,
+            "pairs": 47,
+            "ties": 36,
+            "wins": 5
+          },
+          "original_on_common": -0.0001103066383524144,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.015370327826791992,
+          "common_pairs": 47,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 22,
+            "mean": 0.012978565934358675,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 24
+          },
+          "corrected_on_common": 0.012978565934358675,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.028348893761150667,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "original_on_common": 0.028348893761150667,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0013838740105324603,
+          "common_pairs": 47,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 23,
+            "mean": 0.002157978554989429,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 24
+          },
+          "corrected_on_common": 0.002157978554989429,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.0035418525655218896,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 26
+          },
+          "original_on_common": 0.0035418525655218896,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0007730725968553642,
+          "common_pairs": 47,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 2,
+            "mean": -0.00116600813490786,
+            "pairs": 47,
+            "ties": 43,
+            "wins": 2
+          },
+          "corrected_on_common": -0.00116600813490786,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 5,
+            "mean": -0.00039293553805249586,
+            "pairs": 47,
+            "ties": 37,
+            "wins": 5
+          },
+          "original_on_common": -0.00039293553805249586,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.0004494025352153372,
+          "common_pairs": 47,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 2,
+            "mean": -0.0003350110764199115,
+            "pairs": 47,
+            "ties": 42,
+            "wins": 3
+          },
+          "corrected_on_common": -0.0003350110764199115,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 6,
+            "mean": 0.00011439145879542575,
+            "pairs": 47,
+            "ties": 34,
+            "wins": 7
+          },
+          "original_on_common": 0.00011439145879542575,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.014732837715541073,
+          "common_pairs": 47,
+          "condition": "structural_full",
+          "corrected": {
+            "losses": 21,
+            "mean": 0.013715829660241898,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "corrected_on_common": 0.013715829660241898,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.02844866737578297,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "original_on_common": 0.02844866737578297,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0013114429534749781,
+          "common_pairs": 47,
+          "condition": "structural_full",
+          "corrected": {
+            "losses": 23,
+            "mean": 0.0020895714455462515,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 24
+          },
+          "corrected_on_common": 0.0020895714455462515,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.0034010143990212296,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 26
+          },
+          "original_on_common": 0.0034010143990212296,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0001355824856044449,
+          "common_pairs": 47,
+          "condition": "structural_full",
+          "corrected": {
+            "losses": 1,
+            "mean": -0.00042874440902463784,
+            "pairs": 47,
+            "ties": 45,
+            "wins": 1
+          },
+          "corrected_on_common": -0.00042874440902463784,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 4,
+            "mean": -0.00029316192342019297,
+            "pairs": 47,
+            "ties": 40,
+            "wins": 3
+          },
+          "original_on_common": -0.00029316192342019297,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.0003769714781578551,
+          "common_pairs": 47,
+          "condition": "structural_full",
+          "corrected": {
+            "losses": 2,
+            "mean": -0.00040341818586308903,
+            "pairs": 47,
+            "ties": 44,
+            "wins": 1
+          },
+          "corrected_on_common": -0.00040341818586308903,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 5,
+            "mean": -2.6446707705233958e-05,
+            "pairs": 47,
+            "ties": 37,
+            "wins": 5
+          },
+          "original_on_common": -2.6446707705233958e-05,
+          "original_only": [],
+          "reference": "baseline"
+        }
+      ],
+      "manifest_sha256": "507ce1f411a65b4d04895c88c0c01d24f18c69f71c09ff98235156a81267cf47",
+      "output_hashes": {
+        "E-EXP2-elasticsearch-historical-v1-391960843-baseline": "45fb7cd33270da2136c5fbfc1d52ef9ad9d0e7b37b00bd5070f81c931cf5c06f",
+        "E-EXP2-elasticsearch-historical-v1-391960843-combined": "509157fa64a8cd99bd1346bdb1c64fe0a0cf9b0cc1cc0ad4ab3fb70c7a7ad654",
+        "E-EXP2-elasticsearch-historical-v1-391960843-lightweight_only": "1d0580bef50c1e0285eb304d0d0d957974f9465b3e647c83bc884a1ce370e6bf",
+        "E-EXP2-elasticsearch-historical-v1-391960843-structural_full": "ad4169b913797bc84cf907e395745cf8392e8aeb6f6dbb637bd27d1bee8c44e9",
+        "no-context-391960843": "4da27b5464d6496e15325cdd521af126592e4fb8fac1410851dfe976ca3aae64"
+      },
+      "parse_failures": 0,
+      "scorer_receipt_sha256": "249731130160d82dd051177984868ee602f358ef011591150f78afff8645d6b7",
+      "scores_sha256": "45b56a75428d225f43720a3e633c3b031d853cf29d8445a330f19b824ea2db9d"
+    },
+    "EXP-2-vscode": {
+      "calls": 520,
+      "cells": [
+        {
+          "changed_answers": 88,
+          "condition": "baseline",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.22782027423047732,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.2157760357669305,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 88,
+          "condition": "baseline",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8400553602438706,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8384380598480885,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 88,
+          "condition": "combined",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.22690719898259087,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.21340301487325722,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 88,
+          "condition": "combined",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8401315332605288,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.838155580827823,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 88,
+          "condition": "lightweight_only",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.2269181743895846,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.2152873388281123,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 88,
+          "condition": "lightweight_only",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8400848656892776,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8385306591024766,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 87,
+          "condition": "structural_full",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.22637558565379012,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.2137261509792089,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 87,
+          "condition": "structural_full",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8401833612185258,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8382281265579737,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 103,
+          "condition": "no_context",
+          "context_policy": "no_context_v1",
+          "corrected": 0.2399189585830193,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.21023233731187818,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 103,
+          "condition": "no_context",
+          "context_policy": "no_context_v1",
+          "corrected": 0.8426136540678831,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8373984144284174,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        }
+      ],
+      "cells_executed": 5,
+      "contrasts": [
+        {
+          "change_on_common": -0.01764238280759429,
+          "common_pairs": 104,
+          "condition": "baseline",
+          "corrected": {
+            "losses": 62,
+            "mean": -0.012098684352541968,
+            "pairs": 104,
+            "ties": 1,
+            "wins": 41
+          },
+          "corrected_on_common": -0.012098684352541968,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 52,
+            "mean": 0.005543698455052322,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 52
+          },
+          "original_on_common": 0.005543698455052322,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.003597939243683448,
+          "common_pairs": 104,
+          "condition": "baseline",
+          "corrected": {
+            "losses": 59,
+            "mean": -0.002558293824012463,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 45
+          },
+          "corrected_on_common": -0.002558293824012463,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 56,
+            "mean": 0.0010396454196709853,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 48
+          },
+          "original_on_common": 0.0010396454196709853,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.01618243716180747,
+          "common_pairs": 104,
+          "condition": "combined",
+          "corrected": {
+            "losses": 60,
+            "mean": -0.013011759600428415,
+            "pairs": 104,
+            "ties": 1,
+            "wins": 43
+          },
+          "corrected_on_common": -0.013011759600428415,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 54,
+            "mean": 0.0031706775613790567,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 50
+          },
+          "original_on_common": 0.0031706775613790567,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0032392872067598198,
+          "common_pairs": 104,
+          "condition": "combined",
+          "corrected": {
+            "losses": 59,
+            "mean": -0.0024821208073542668,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 45
+          },
+          "corrected_on_common": -0.0024821208073542668,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 55,
+            "mean": 0.0007571663994055528,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 49
+          },
+          "original_on_common": 0.0007571663994055528,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": 0.0014599456457868197,
+          "common_pairs": 104,
+          "condition": "combined",
+          "corrected": {
+            "losses": 10,
+            "mean": -0.000913075247886446,
+            "pairs": 104,
+            "ties": 85,
+            "wins": 9
+          },
+          "corrected_on_common": -0.000913075247886446,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 9,
+            "mean": -0.0023730208936732656,
+            "pairs": 104,
+            "ties": 87,
+            "wins": 8
+          },
+          "original_on_common": -0.0023730208936732656,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": 0.0003586520369236286,
+          "common_pairs": 104,
+          "condition": "combined",
+          "corrected": {
+            "losses": 9,
+            "mean": 7.617301665819608e-05,
+            "pairs": 104,
+            "ties": 84,
+            "wins": 11
+          },
+          "corrected_on_common": 7.617301665819608e-05,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 7,
+            "mean": -0.0002824790202654325,
+            "pairs": 104,
+            "ties": 86,
+            "wins": 11
+          },
+          "original_on_common": -0.0002824790202654325,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.018055785709668825,
+          "common_pairs": 104,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 60,
+            "mean": -0.013000784193434688,
+            "pairs": 104,
+            "ties": 1,
+            "wins": 43
+          },
+          "corrected_on_common": -0.013000784193434688,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 53,
+            "mean": 0.005055001516234138,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 51
+          },
+          "original_on_common": 0.005055001516234138,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0036610330526645365,
+          "common_pairs": 104,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 59,
+            "mean": -0.0025287883786054757,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 45
+          },
+          "corrected_on_common": -0.0025287883786054757,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 54,
+            "mean": 0.0011322446740590609,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 50
+          },
+          "original_on_common": 0.0011322446740590609,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0004134029020745356,
+          "common_pairs": 104,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 8,
+            "mean": -0.0009020998408927199,
+            "pairs": 104,
+            "ties": 86,
+            "wins": 10
+          },
+          "corrected_on_common": -0.0009020998408927199,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 8,
+            "mean": -0.0004886969388181843,
+            "pairs": 104,
+            "ties": 87,
+            "wins": 9
+          },
+          "original_on_common": -0.0004886969388181843,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -6.309380898108849e-05,
+          "common_pairs": 104,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 9,
+            "mean": 2.9505445406987117e-05,
+            "pairs": 104,
+            "ties": 85,
+            "wins": 10
+          },
+          "corrected_on_common": 2.9505445406987117e-05,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 7,
+            "mean": 9.259925438807561e-05,
+            "pairs": 104,
+            "ties": 85,
+            "wins": 12
+          },
+          "original_on_common": 9.259925438807561e-05,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.017037186596559898,
+          "common_pairs": 104,
+          "condition": "structural_full",
+          "corrected": {
+            "losses": 61,
+            "mean": -0.013543372929229146,
+            "pairs": 104,
+            "ties": 1,
+            "wins": 42
+          },
+          "corrected_on_common": -0.013543372929229146,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 55,
+            "mean": 0.003493813667330753,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 49
+          },
+          "original_on_common": 0.003493813667330753,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0032600049789135274,
+          "common_pairs": 104,
+          "condition": "structural_full",
+          "corrected": {
+            "losses": 59,
+            "mean": -0.0024302928493573116,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 45
+          },
+          "corrected_on_common": -0.0024302928493573116,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 56,
+            "mean": 0.0008297121295562157,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 48
+          },
+          "original_on_common": 0.0008297121295562157,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": 0.0006051962110343914,
+          "common_pairs": 104,
+          "condition": "structural_full",
+          "corrected": {
+            "losses": 11,
+            "mean": -0.0014446885766871782,
+            "pairs": 104,
+            "ties": 81,
+            "wins": 12
+          },
+          "corrected_on_common": -0.0014446885766871782,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 13,
+            "mean": -0.0020498847877215695,
+            "pairs": 104,
+            "ties": 80,
+            "wins": 11
+          },
+          "original_on_common": -0.0020498847877215695,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": 0.00033793426476992096,
+          "common_pairs": 104,
+          "condition": "structural_full",
+          "corrected": {
+            "losses": 12,
+            "mean": 0.00012800097465515137,
+            "pairs": 104,
+            "ties": 80,
+            "wins": 12
+          },
+          "corrected_on_common": 0.00012800097465515137,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 11,
+            "mean": -0.00020993329011476957,
+            "pairs": 104,
+            "ties": 79,
+            "wins": 14
+          },
+          "original_on_common": -0.00020993329011476957,
+          "original_only": [],
+          "reference": "baseline"
+        }
+      ],
+      "manifest_sha256": "cc1f51982f36e69d4cc07b104f36c0c83922196bb81c555cb786679e266c024d",
+      "output_hashes": {
+        "E-EXP2-vscode-historical-v1-391960843-baseline": "1b32d9400e6b3fdb08acc952510ad1ae9a539dec19759c785592542549b7006b",
+        "E-EXP2-vscode-historical-v1-391960843-combined": "1bd68ddc4a5c87edcbd5916044c03f14f46b8d6d813349432254df68c173c7fd",
+        "E-EXP2-vscode-historical-v1-391960843-lightweight_only": "2682f3adc91e11011783caa011ac4ca35dff9e14f48d81849e12495eb9451ddc",
+        "E-EXP2-vscode-historical-v1-391960843-structural_full": "69d1f522cd5ec4a791f790c762f970a790f224cce77032397bd3b08e409d6950",
+        "no-context-391960843": "5a5e6e3440f4a94c02f2c41892827e68944ac54da59c1bde22ad8c3ed47a092d"
+      },
+      "parse_failures": 0,
+      "scorer_receipt_sha256": "4ed3ccfc96f7b0e442dab106ed0078cb51d8a62a3ccccf33a494df434eba978b",
+      "scores_sha256": "d8053b083686b204212bfafabd7f33f6f64ee85e91a8aff702d581d121e96d6d"
+    },
+    "S061-elasticsearch": {
+      "calls": 188,
+      "cells": [
+        {
+          "changed_answers": 36,
+          "condition": "baseline",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.25118297587463173,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.23479224196454496,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 36,
+          "condition": "baseline",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8603384976691388,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8577931130186041,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 37,
+          "condition": "lightweight_density",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.252225101021583,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.23727395267075782,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 37,
+          "condition": "lightweight_density",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8600247794009269,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8577502192334926,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 37,
+          "condition": "lightweight_only",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.25089239117823486,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.2357500683413317,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 37,
+          "condition": "lightweight_only",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8599848201934327,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8576791324514024,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 46,
+          "condition": "no_context",
+          "context_policy": "no_context_v1",
+          "corrected": 0.23703840180536517,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_answer_token_f1",
+          "original": 0.21606399588194053,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        },
+        {
+          "changed_answers": 46,
+          "condition": "no_context",
+          "context_policy": "no_context_v1",
+          "corrected": 0.8578455080377295,
+          "corrected_missing": 0,
+          "corrected_scored": 47,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8547566659907078,
+          "original_missing": 0,
+          "original_scored": 47,
+          "questions": 47
+        }
+      ],
+      "cells_executed": 4,
+      "contrasts": [
+        {
+          "change_on_common": -0.004583672013337887,
+          "common_pairs": 47,
+          "condition": "baseline",
+          "corrected": {
+            "losses": 21,
+            "mean": 0.014144574069266535,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "corrected_on_common": 0.014144574069266535,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.018728246082604424,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "original_on_common": 0.018728246082604424,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0005434573964869723,
+          "common_pairs": 47,
+          "condition": "baseline",
+          "corrected": {
+            "losses": 22,
+            "mean": 0.0024929896314093408,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 25
+          },
+          "corrected_on_common": 0.0024929896314093408,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.003036447027896313,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 26
+          },
+          "original_on_common": 0.003036447027896313,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.006023257572599469,
+          "common_pairs": 47,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 21,
+            "mean": 0.015186699216217837,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "corrected_on_common": 0.015186699216217837,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 20,
+            "mean": 0.021209956788817305,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 26
+          },
+          "original_on_common": 0.021209956788817305,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0008142818795873764,
+          "common_pairs": 47,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 23,
+            "mean": 0.002179271363197489,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 24
+          },
+          "corrected_on_common": 0.002179271363197489,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.0029935532427848655,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 26
+          },
+          "original_on_common": 0.0029935532427848655,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0014395855592615823,
+          "common_pairs": 47,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 1,
+            "mean": 0.0010421251469513017,
+            "pairs": 47,
+            "ties": 43,
+            "wins": 3
+          },
+          "corrected_on_common": 0.0010421251469513017,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 0,
+            "mean": 0.002481710706212884,
+            "pairs": 47,
+            "ties": 41,
+            "wins": 6
+          },
+          "original_on_common": 0.002481710706212884,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.00027082448310040416,
+          "common_pairs": 47,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 2,
+            "mean": -0.0003137182682118517,
+            "pairs": 47,
+            "ties": 42,
+            "wins": 3
+          },
+          "corrected_on_common": -0.0003137182682118517,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 3,
+            "mean": -4.28937851114476e-05,
+            "pairs": 47,
+            "ties": 41,
+            "wins": 3
+          },
+          "original_on_common": -4.28937851114476e-05,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.00019117448607800018,
+          "common_pairs": 47,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 0,
+            "mean": 0.0013327098433481418,
+            "pairs": 47,
+            "ties": 46,
+            "wins": 1
+          },
+          "corrected_on_common": 0.0013327098433481418,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 0,
+            "mean": 0.001523884329426142,
+            "pairs": 47,
+            "ties": 45,
+            "wins": 2
+          },
+          "original_on_common": 0.001523884329426142,
+          "original_only": [],
+          "reference": "lightweight_only"
+        },
+        {
+          "change_on_common": -3.112757459599921e-05,
+          "common_pairs": 47,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 0,
+            "mean": 3.995920749420815e-05,
+            "pairs": 47,
+            "ties": 46,
+            "wins": 1
+          },
+          "corrected_on_common": 3.995920749420815e-05,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 0,
+            "mean": 7.108678209020736e-05,
+            "pairs": 47,
+            "ties": 45,
+            "wins": 2
+          },
+          "original_on_common": 7.108678209020736e-05,
+          "original_only": [],
+          "reference": "lightweight_only"
+        },
+        {
+          "change_on_common": -0.005832083086521469,
+          "common_pairs": 47,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 21,
+            "mean": 0.013853989372869696,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "corrected_on_common": 0.013853989372869696,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.019686072459391163,
+            "pairs": 47,
+            "ties": 1,
+            "wins": 25
+          },
+          "original_on_common": 0.019686072459391163,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0007831543049913772,
+          "common_pairs": 47,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 23,
+            "mean": 0.002139312155703281,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 24
+          },
+          "corrected_on_common": 0.002139312155703281,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 21,
+            "mean": 0.002922466460694658,
+            "pairs": 47,
+            "ties": 0,
+            "wins": 26
+          },
+          "original_on_common": 0.002922466460694658,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0012484110731835823,
+          "common_pairs": 47,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 1,
+            "mean": -0.0002905846963968401,
+            "pairs": 47,
+            "ties": 44,
+            "wins": 2
+          },
+          "corrected_on_common": -0.0002905846963968401,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 0,
+            "mean": 0.0009578263767867422,
+            "pairs": 47,
+            "ties": 43,
+            "wins": 4
+          },
+          "original_on_common": 0.0009578263767867422,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.00023969690850440492,
+          "common_pairs": 47,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 2,
+            "mean": -0.0003536774757060599,
+            "pairs": 47,
+            "ties": 43,
+            "wins": 2
+          },
+          "corrected_on_common": -0.0003536774757060599,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 3,
+            "mean": -0.00011398056720165496,
+            "pairs": 47,
+            "ties": 43,
+            "wins": 1
+          },
+          "original_on_common": -0.00011398056720165496,
+          "original_only": [],
+          "reference": "baseline"
+        }
+      ],
+      "manifest_sha256": "f78f6398eb29141c7bd9e93c20d9d4574d153783d66b9e29fd1c872a7bcd49df",
+      "output_hashes": {
+        "E-EXP-S061-elasticsearch-v1-391960843-baseline": "62b5a888f1cc77f161e19691c8577f0a2bc82fb164a12d8a84a3a95a421caefa",
+        "E-EXP-S061-elasticsearch-v1-391960843-lightweight_density": "80108decb16da91b4498b0e709dec9d4b6567194e2282bdbdbd5e658b428a1d3",
+        "E-EXP-S061-elasticsearch-v1-391960843-lightweight_only": "bd6d28cea1c86109f88e7b928fa45343de2af42960f1f9e253b3b6681af7912b",
+        "no-context-391960843": "cd95cc9a66d60aefc5796be60be403870e2d0c148d2d930917d67536cb93159c"
+      },
+      "parse_failures": 0,
+      "scorer_receipt_sha256": "91cb15ff99ab7646b72c8b214176fe3aadafa591ecf3624fd05c9bbf9945d303",
+      "scores_sha256": "2bcf8cdca4e491e62763214e324f16d5e132519e8f032aa26f525dd359448bb7"
+    },
+    "S061-vscode": {
+      "calls": 416,
+      "cells": [
+        {
+          "changed_answers": 88,
+          "condition": "baseline",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.22782027423047732,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.2145469442294775,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 88,
+          "condition": "baseline",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8400553579513843,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8383166480522889,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 89,
+          "condition": "lightweight_density",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.2264962275230939,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.214380355446098,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 89,
+          "condition": "lightweight_density",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8400624199555471,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8382732610289867,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 89,
+          "condition": "lightweight_only",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.22713708677693198,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.2140345402126423,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 89,
+          "condition": "lightweight_only",
+          "context_policy": "retrieved_passages_v1",
+          "corrected": 0.8400702184209456,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.8380128076443305,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 102,
+          "condition": "no_context",
+          "context_policy": "no_context_v1",
+          "corrected": 0.2399189585830193,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_answer_token_f1",
+          "original": 0.21232207611110768,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        },
+        {
+          "changed_answers": 102,
+          "condition": "no_context",
+          "context_policy": "no_context_v1",
+          "corrected": 0.8426136592259774,
+          "corrected_missing": 0,
+          "corrected_scored": 104,
+          "metric": "synth_bertscore_f1",
+          "original": 0.837931378529622,
+          "original_missing": 0,
+          "original_scored": 104,
+          "questions": 104
+        }
+      ],
+      "cells_executed": 4,
+      "contrasts": [
+        {
+          "change_on_common": -0.014323552470911797,
+          "common_pairs": 104,
+          "condition": "baseline",
+          "corrected": {
+            "losses": 62,
+            "mean": -0.012098684352541968,
+            "pairs": 104,
+            "ties": 1,
+            "wins": 41
+          },
+          "corrected_on_common": -0.012098684352541968,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 50,
+            "mean": 0.0022248681183698296,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 54
+          },
+          "original_on_common": 0.0022248681183698296,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.002943570797259991,
+          "common_pairs": 104,
+          "condition": "baseline",
+          "corrected": {
+            "losses": 59,
+            "mean": -0.00255830127459306,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 45
+          },
+          "corrected_on_common": -0.00255830127459306,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 53,
+            "mean": 0.00038526952266693115,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 51
+          },
+          "original_on_common": 0.00038526952266693115,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.015481010394915678,
+          "common_pairs": 104,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 60,
+            "mean": -0.013422731059925384,
+            "pairs": 104,
+            "ties": 1,
+            "wins": 43
+          },
+          "corrected_on_common": -0.013422731059925384,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 49,
+            "mean": 0.002058279334990295,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 55
+          },
+          "original_on_common": 0.002058279334990295,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.002893121769795051,
+          "common_pairs": 104,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 59,
+            "mean": -0.0025512392704303446,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 45
+          },
+          "corrected_on_common": -0.0025512392704303446,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 54,
+            "mean": 0.00034188249936470617,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 50
+          },
+          "original_on_common": 0.00034188249936470617,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.0011574579240038805,
+          "common_pairs": 104,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 9,
+            "mean": -0.001324046707383415,
+            "pairs": 104,
+            "ties": 87,
+            "wins": 8
+          },
+          "corrected_on_common": -0.001324046707383415,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 6,
+            "mean": -0.00016658878337953467,
+            "pairs": 104,
+            "ties": 89,
+            "wins": 9
+          },
+          "original_on_common": -0.00016658878337953467,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": 5.0449027464939995e-05,
+          "common_pairs": 104,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 9,
+            "mean": 7.062004162715031e-06,
+            "pairs": 104,
+            "ties": 86,
+            "wins": 9
+          },
+          "corrected_on_common": 7.062004162715031e-06,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 9,
+            "mean": -4.338702330222497e-05,
+            "pairs": 104,
+            "ties": 87,
+            "wins": 8
+          },
+          "original_on_common": -4.338702330222497e-05,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": -0.000986674487293778,
+          "common_pairs": 104,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 2,
+            "mean": -0.0006408592538380951,
+            "pairs": 104,
+            "ties": 101,
+            "wins": 1
+          },
+          "corrected_on_common": -0.0006408592538380951,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 1,
+            "mean": 0.0003458152334556828,
+            "pairs": 104,
+            "ties": 102,
+            "wins": 1
+          },
+          "original_on_common": 0.0003458152334556828,
+          "original_only": [],
+          "reference": "lightweight_only"
+        },
+        {
+          "change_on_common": -0.00026825185005481425,
+          "common_pairs": 104,
+          "condition": "lightweight_density",
+          "corrected": {
+            "losses": 2,
+            "mean": -7.798465398641733e-06,
+            "pairs": 104,
+            "ties": 101,
+            "wins": 1
+          },
+          "corrected_on_common": -7.798465398641733e-06,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 1,
+            "mean": 0.00026045338465617254,
+            "pairs": 104,
+            "ties": 101,
+            "wins": 2
+          },
+          "original_on_common": 0.00026045338465617254,
+          "original_only": [],
+          "reference": "lightweight_only"
+        },
+        {
+          "change_on_common": -0.0144943359076219,
+          "common_pairs": 104,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 60,
+            "mean": -0.01278187180608729,
+            "pairs": 104,
+            "ties": 1,
+            "wins": 43
+          },
+          "corrected_on_common": -0.01278187180608729,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 49,
+            "mean": 0.0017124641015346122,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 55
+          },
+          "original_on_common": 0.0017124641015346122,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.002624869919740237,
+          "common_pairs": 104,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 59,
+            "mean": -0.002543440805031703,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 45
+          },
+          "corrected_on_common": -0.002543440805031703,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 55,
+            "mean": 8.142911470853366e-05,
+            "pairs": 104,
+            "ties": 0,
+            "wins": 49
+          },
+          "original_on_common": 8.142911470853366e-05,
+          "original_only": [],
+          "reference": "no_context"
+        },
+        {
+          "change_on_common": -0.00017078343671010258,
+          "common_pairs": 104,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 9,
+            "mean": -0.00068318745354532,
+            "pairs": 104,
+            "ties": 85,
+            "wins": 10
+          },
+          "corrected_on_common": -0.00068318745354532,
+          "corrected_only": [],
+          "metric": "synth_answer_token_f1",
+          "original": {
+            "losses": 7,
+            "mean": -0.0005124040168352175,
+            "pairs": 104,
+            "ties": 88,
+            "wins": 9
+          },
+          "original_on_common": -0.0005124040168352175,
+          "original_only": [],
+          "reference": "baseline"
+        },
+        {
+          "change_on_common": 0.0003187008775197543,
+          "common_pairs": 104,
+          "condition": "lightweight_only",
+          "corrected": {
+            "losses": 10,
+            "mean": 1.4860469561356764e-05,
+            "pairs": 104,
+            "ties": 84,
+            "wins": 10
+          },
+          "corrected_on_common": 1.4860469561356764e-05,
+          "corrected_only": [],
+          "metric": "synth_bertscore_f1",
+          "original": {
+            "losses": 11,
+            "mean": -0.0003038404079583975,
+            "pairs": 104,
+            "ties": 85,
+            "wins": 8
+          },
+          "original_on_common": -0.0003038404079583975,
+          "original_only": [],
+          "reference": "baseline"
+        }
+      ],
+      "manifest_sha256": "cc9b70da5479ca90f0f2a1589f14935c22826f8b070da22553a151019a9cb639",
+      "output_hashes": {
+        "E-EXP-S061-vscode-v1-391960843-baseline": "39ae279a79b79745fe12e8437439aedbffd21aac94cfa685afc6f4b3d75cad23",
+        "E-EXP-S061-vscode-v1-391960843-lightweight_density": "ef2ab3d9bb0b79b6536a7b4f82a0d8286689f0862f8c3d6908e81bc77d4d7319",
+        "E-EXP-S061-vscode-v1-391960843-lightweight_only": "16c21cd2e8c16ae6ecccd4c14f4ed20a80f8caeba328703490a95b7fa66e925a",
+        "no-context-391960843": "82b5263c0afccacefdb099a621db573660c7836b8e8349227a17bfe5ea113129"
+      },
+      "parse_failures": 0,
+      "scorer_receipt_sha256": "8e30e9cd122810841d8dffff5fb840e4dedcb46f7a9fd22eacfe181936357f15",
+      "scores_sha256": "a617e187bb8814a263d48b7aae743ce48f3ed45f78c138ce6fe59710482cf911"
+    }
+  },
+  "scope": "synthesis only"
+}

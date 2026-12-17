@@ -1,0 +1,77 @@
+{
+  "candidate_experiment_id": "E-EXP-S061-elasticsearch-v1",
+  "entries": [
+    {
+      "arm": "retrieved_passages_v1",
+      "calls": 47,
+      "condition": "baseline",
+      "output_sha256": "62b5a888f1cc77f161e19691c8577f0a2bc82fb164a12d8a84a3a95a421caefa",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": "d63aa3a2b4a020b7752afb16e219a15174720a5c6121acfc2319b6410bba649b",
+      "status": "completed"
+    },
+    {
+      "arm": "retrieved_passages_v1",
+      "calls": 47,
+      "condition": "lightweight_density",
+      "output_sha256": "80108decb16da91b4498b0e709dec9d4b6567194e2282bdbdbd5e658b428a1d3",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": "538b829fba192b065e61caab56f3bf28e485e3464ee32321963e2d76fea5cbf4",
+      "status": "completed"
+    },
+    {
+      "arm": "retrieved_passages_v1",
+      "calls": 47,
+      "condition": "lightweight_only",
+      "output_sha256": "bd6d28cea1c86109f88e7b928fa45343de2af42960f1f9e253b3b6681af7912b",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": "53e3966a8147bdcd31ff245592a7847e8b41ca1fdc07d227972850eaec41c4ee",
+      "status": "completed"
+    },
+    {
+      "arm": "no_context_v1",
+      "calls": 47,
+      "condition": null,
+      "output_sha256": "cd95cc9a66d60aefc5796be60be403870e2d0c148d2d930917d67536cb93159c",
+      "parse_failures": 0,
+      "row_count": 47,
+      "seed": 391960843,
+      "source_answers_sha256": null,
+      "status": "completed"
+    }
+  ],
+  "model_policy": {
+    "backend": "ollama",
+    "context_cache_bytes_per_request": 1000000000,
+    "context_window_tokens": 8192,
+    "endpoint": "http://127.0.0.1:11434",
+    "immutable_revision": true,
+    "max_attempts": 1,
+    "max_output_tokens": 256,
+    "metadata": {},
+    "model_name": "qwen3:14b",
+    "model_revision": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+    "model_weight_bytes": 10000000000,
+    "policy_id": "exp1d_qwen3_14b_synthesis",
+    "policy_sha256": "6c43c3d636eb86b56b495758c09331ed0367b1a10ce5b3b1999ed43f8235423d",
+    "policy_version": "1.0.0",
+    "precision": "quantized_int4",
+    "quantization": "Q4_K_M",
+    "requested_concurrency": 1,
+    "runtime_overhead_bytes": 1884901888,
+    "schema_version": "docspectra.model_policy.v1",
+    "seed": 391960843,
+    "temperature": 0.0,
+    "thinking": false,
+    "timeout_seconds": 300.0,
+    "top_p": 1.0
+  },
+  "prompt_bundle_sha256": "3c3d1e3a9df3be38c8bdd86fc97633fb62622a10a31850d474fa06463711fb0d",
+  "questions_sha256": "a3a4da80073f9b4328972d55c32354d0653f8b771e3f31c86479147416015b69"
+}

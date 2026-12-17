@@ -1,0 +1,19 @@
+# S051: the metric configuration bound only by the E-EXP5-* experiment configs
+# (metric_config_full). It enables the DocEng docstyle family beside the three
+# historical families and the fragment-aware link diagnosis; no historical
+# configuration names either, so no historical metrics.jsonl changes.
+enabled_families:
+  - structural
+  - lightweight
+  - specificity
+  - docstyle
+link_diagnosis: true
+structural_condition: structural_full
+short_section_max_words: 20
+long_section_min_words: 200
+spectral_dense_threshold: 1200
+spectral_solver_tolerance: 1.0e-7
+spectral_max_iterations: 10000
+magnetic_charge: 0.25
+dispersion_k: 10
+phase_k: 10

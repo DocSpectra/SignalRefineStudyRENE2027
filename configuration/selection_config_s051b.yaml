@@ -1,0 +1,58 @@
+# S051a (for S051b): the per-rule quota selector of the E-EXP5 campaign.
+# Written once from the S051 measurements and the user's 2026-09-19 decisions:
+# DOCSTYLE_UNGROUNDED_UNIT 0 (its Tier-2 action does not exist),
+# STRUCT_BROKEN_LINK_CLUSTER null (no quota -- every flagged page, bounded only
+# by the structural lane cap of lane_s051b_structural.yaml), the two ranked
+# docstyle rules at Measurement 1's quotas (40 / 30). max_candidates is a total
+# cap covering the finite quotas (70) plus the structural lane cap (200).
+# selection_config_s051.yaml stays Measurement 1's and is not edited.
+schema_version: docspectra.selection_config.v1
+policy_name: docspectra-s051b-per-rule-quota
+policy_version: "1.0.0"
+priority_factors:
+  - severity
+retrieval_priority_enabled: false
+deduplication_scope: lane_unit_v1
+fill_policy: per_rule_quota
+minimum_severity: low
+severity_weights:
+  info: 0
+  low: 1
+  medium: 2
+  high: 3
+  critical: 4
+max_candidates: 270
+max_candidates_per_lane:
+  lightweight: 0
+  structural: 200
+  specificity: 0
+  docstyle: 70
+max_candidates_per_rule:
+  DOCSTYLE_PROSE_PROCEDURE: 30
+  DOCSTYLE_UNGROUNDED_UNIT: 0
+  DOCSTYLE_VAGUE_UNIT: 40
+  LW_BROKEN_LINK_CLUSTER: 0
+  LW_HEADING_STRUCTURE_ISSUE: 0
+  LW_OVERSIZED_PAGE: 0
+  SPEC_LOW_SPECIFICITY: 0
+  SPEC_VAGUE_PROCEDURE: 0
+  STRUCT_BROKEN_LINK_CLUSTER: null
+candidate_type_by_finding_type:
+  BROKEN_LINK_CLUSTER: link_repair
+  PROSE_PROCEDURE: procedure_enumeration
+  UNGROUNDED_UNIT: pronoun_grounding
+  VAGUE_UNIT: unit_specification
+objective_by_candidate_type:
+  link_repair: Investigate a repository-grounded repair for unresolved links.
+  procedure_enumeration: Investigate whether the scoped prose is a step sequence that an ordered list would make explicit.
+  pronoun_grounding: Investigate which referents the scoped prose names only by pronoun.
+  unit_specification: Investigate which hedged statements of the scoped text unit repository evidence can make specific.
+required_evidence_by_candidate_type:
+  link_repair:
+    - authored link target and repository destination
+  procedure_enumeration:
+    - current section prose and its sentence order
+  pronoun_grounding:
+    - current text unit and the preceding sentences' referents
+  unit_specification:
+    - current text unit and repository-grounded content evidence for each hedged statement

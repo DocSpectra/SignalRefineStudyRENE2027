@@ -1,0 +1,20 @@
+{
+  "schema_version": "docspectra.author_prompt_bundle.v1",
+  "prompt_version": "exp3_author_prompt_s064_v1",
+  "sprint": "S064",
+  "action_space": "in_place_v1",
+  "output_contract": {
+    "type": "object",
+    "properties": {
+      "patch_type": {"type": "string", "enum": ["append_v1", "insert_after_heading_v1", "replace_section_v1", "add_link_v1"]},
+      "target_heading": {"type": "string"},
+      "text": {"type": "string"},
+      "link_target": {"type": "string"},
+      "summary": {"type": "string"},
+      "rationale": {"type": "string"}
+    },
+    "required": ["patch_type", "target_heading", "text", "link_target", "summary", "rationale"],
+    "max_text_characters": 4000
+  },
+  "author_prompt": "Propose one bounded documentation change from typed findings, repository evidence, and source context. Your edit must fix the finding. Cite every substantive change. Do not optimize metrics, claim evaluation results, apply the patch, or approve your work.\nChoose exactly one action and return it as the patch_type field:\n- append_v1: append text as a new final section of the file. target_heading and link_target are empty strings.\n- insert_after_heading_v1: insert text as a new paragraph immediately after the paragraph that follows the heading named in target_heading (before the next heading of any level). link_target is an empty string.\n- replace_section_v1: replace the body of the section under the heading named in target_heading (the lines after that heading up to the next heading of the same or higher level) with text; the heading line itself is kept. Use this only when the existing body is unclear or wrong according to the evidence, and keep every supported command, option, and constraint. link_target is an empty string.\n- add_link_v1: add one cross-reference at the end of the section under the heading named in target_heading, pointing to another Markdown page of this documentation set; link_target is that page's path relative to the file being edited (for example ../operator-manual/declarative-setup.md) and text is an empty string.\ntarget_heading must be copied verbatim from a heading line of the source context (without the leading # characters) that occurs exactly once in the file. text is Markdown in the file's existing style, at most 4000 characters, and never a heading line."
+}

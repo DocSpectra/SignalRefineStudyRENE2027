@@ -1,0 +1,32 @@
+{
+  "argo": {
+    "authoring_commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+    "commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+    "docs_root": "docs",
+    "license": "Apache-2.0",
+    "license_source": "https://github.com/argoproj/argo-cd/blob/f8707f822736352ae557a2a3bd6589666b88402b/LICENSE",
+    "notice": "licenses/argo.txt",
+    "question_count": 32,
+    "upstream": "https://github.com/argoproj/argo-cd"
+  },
+  "elasticsearch": {
+    "authoring_commit": "a1d4031bca59d5d5668020b56ee9db17d2a12c3e",
+    "commit": "a1d4031bca59d5d5668020b56ee9db17d2a12c3e",
+    "docs_root": ".",
+    "license": "CC-BY-NC-ND-4.0",
+    "license_source": "https://github.com/elastic/docs-content/blob/a1d4031bca59d5d5668020b56ee9db17d2a12c3e/LICENSE",
+    "notice": "licenses/elasticsearch.txt",
+    "question_count": 47,
+    "upstream": "https://github.com/elastic/docs-content"
+  },
+  "vscode": {
+    "authoring_commit": "136b836f6223f6931b717911efc3e0b7764f2fff",
+    "commit": "8f89278b1fbe4ee0b8a69cd6103f0668d569a9e1",
+    "docs_root": ".",
+    "license": "CC-BY-3.0-US (docs), MIT (code)",
+    "license_source": "https://github.com/microsoft/vscode-docs/blob/8f89278b1fbe4ee0b8a69cd6103f0668d569a9e1/LICENSE.md",
+    "notice": "licenses/vscode.txt",
+    "question_count": 104,
+    "upstream": "https://github.com/microsoft/vscode-docs"
+  }
+}

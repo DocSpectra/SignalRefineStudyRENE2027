@@ -1,0 +1,324 @@
+{
+  "authoring-manifest": {
+    "conditions": [
+      "baseline",
+      "oracle_support_lightweight",
+      "oracle_support_specificity",
+      "oracle_support_structural_full",
+      "oracle_support_combined"
+    ],
+    "experiment_id": "E-EXP1o-argo-nofaq-v1",
+    "schema_version": "docspectra.direct_exp1_authoring.v1",
+    "seeds": [
+      391960843,
+      864949252,
+      1477285248
+    ],
+    "snapshots": [
+      {
+        "candidate_commit": "7ed33477ba25916d382bf8fe1e6f71d2d559ff5e",
+        "candidate_manifest_sha256": "e88b328f8bfa8fddd76d43092de478412e627952117c38e0b7f849a97050836b",
+        "candidate_tree": "3ad804ad117633d73bb5c7836b67429640c70051",
+        "condition": "baseline",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-391960843-baseline",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "996fb0d5ac50dfa7e2a165d46dc3ad8f659c9dbf",
+        "candidate_manifest_sha256": "27a3ba18e1e0ddd72330ebdec47bf6486b3156bd5d1c29b61959919dce544ec4",
+        "candidate_tree": "955d460263e37db5185fb0677844c3dd40d60672",
+        "condition": "oracle_support_lightweight",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-391960843-oracle_support_lightweight",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "2996b1cb0e10d44bc0c1a6a9670318266e1885e0",
+        "candidate_manifest_sha256": "0128c7115d9003c39fd8b646f362217d12990d9875dc5fd4ed5d1c6891ac17bf",
+        "candidate_tree": "74389666ab6c379ab0fe7d70503e7cfe5b493620",
+        "condition": "oracle_support_specificity",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-391960843-oracle_support_specificity",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "542e5cf96f6ddb7d2949e71818c5ed8c7a30834d",
+        "candidate_manifest_sha256": "06d0e56cca7c34832644ee0d52cd0a915aba528c81a89c3678523f7d2b250212",
+        "candidate_tree": "07ffa17149b0c4d171bc1fb066451462b5ebea31",
+        "condition": "oracle_support_structural_full",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-391960843-oracle_support_structural_full",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "0b1584e5ec1bcff96e4bf5e960e92ad01e522b40",
+        "candidate_manifest_sha256": "bcd5652f096371d0b71271fb3005442f65afa6de7409da45ef7c9e5686e5500a",
+        "candidate_tree": "e5675db45c073ea6b7c4e5d66db2c5b8d48578ec",
+        "condition": "oracle_support_combined",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-391960843-oracle_support_combined",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "7ed33477ba25916d382bf8fe1e6f71d2d559ff5e",
+        "candidate_manifest_sha256": "361b1ecc8be5b44619e7c5732d147873d5a1e17216034b8b9f355abacd2cbb62",
+        "candidate_tree": "3ad804ad117633d73bb5c7836b67429640c70051",
+        "condition": "baseline",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-864949252-baseline",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "685310d9aa6a3a11b3a80fef58c35eceba103c00",
+        "candidate_manifest_sha256": "1245ff328a56e63363aeee7e538ffe75225e2e531bb20ebb9f7e8986b83f3a8d",
+        "candidate_tree": "f86db7a04292efc46fb0adebdf36855e9646882d",
+        "condition": "oracle_support_lightweight",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-864949252-oracle_support_lightweight",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "e4893cb74a79a5dc339f4dfda9805e3fdbd9d291",
+        "candidate_manifest_sha256": "74b373baf5449ccefff252169f5d53090ecd39bdaaf92b1e6b392ff2dd826a21",
+        "candidate_tree": "2d0b00023699ab1968e138226e8fd9239aba4c09",
+        "condition": "oracle_support_specificity",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-864949252-oracle_support_specificity",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "84b5fa1ceaf7ff1495339065fa1d7a1919511816",
+        "candidate_manifest_sha256": "48cbd666b913e4b374e4907cd5dcb1591660d0d2e99f0dd74fd54c03772fe804",
+        "candidate_tree": "4b36a2bbfe196c4b054e00e5f15bb2e3e70340dd",
+        "condition": "oracle_support_structural_full",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-864949252-oracle_support_structural_full",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "25d7468d40524843e0ccec9b6f098618b550c42f",
+        "candidate_manifest_sha256": "7de077b2fcf42f6cb9994afdf0a82c48b36cf5d72c003e7fbead95a1a53cebd0",
+        "candidate_tree": "b0fd6cf5a078265041f85836d32090b482d9d64f",
+        "condition": "oracle_support_combined",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-864949252-oracle_support_combined",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "7ed33477ba25916d382bf8fe1e6f71d2d559ff5e",
+        "candidate_manifest_sha256": "cf6c1b80b71b010f1609925a553adb6152c66cc5668e507c5f3628943cce25c5",
+        "candidate_tree": "3ad804ad117633d73bb5c7836b67429640c70051",
+        "condition": "baseline",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-1477285248-baseline",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "babef8629941764cf7281498affa66a949eff941",
+        "candidate_manifest_sha256": "0190a6e4579db7dcc7199e1a7c730046b1408a7968fd371d52b9f4c0dc2a6b39",
+        "candidate_tree": "924a7837ce7647ec2faca4602f145e3e99564a79",
+        "condition": "oracle_support_lightweight",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-1477285248-oracle_support_lightweight",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "6860378bc5a048dde2d2dd539501edbd55b42205",
+        "candidate_manifest_sha256": "98ea8def91f898d06f37457c90a400c2dd1e52b52e955d207cc15af571a6cbe2",
+        "candidate_tree": "6876c2a1a6dba938a8e9dd77cf0864fd87531729",
+        "condition": "oracle_support_specificity",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-1477285248-oracle_support_specificity",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "c3f943bf46c5b9e9d0f6dd8d1a9ceafa9ebb8b00",
+        "candidate_manifest_sha256": "dd081d0aa3c1c3e05f48016f76c336c0fdd1ce064358c84be05ba3a888ffd201",
+        "candidate_tree": "a618fd84a12b7b8cc06b7a9ef66e564d66fe650c",
+        "condition": "oracle_support_structural_full",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-1477285248-oracle_support_structural_full",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "0a132a0265d761fcfd9d99d393670c504440f802",
+        "candidate_manifest_sha256": "d9ceea5373afcb4101107f64e7d8e4d9c9a2ef563bc850d80b38f4f819969c1c",
+        "candidate_tree": "8beefb6780c8b9fc18fea47809c52f7fd0c23675",
+        "condition": "oracle_support_combined",
+        "execution_id": "E-EXP1o-argo-nofaq-v1-1477285248-oracle_support_combined",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      }
+    ],
+    "source_commit": "42d66f783748dba07db1e619c8fd24b81f42d151",
+    "upstream": "exp1-direct/campaign-exp1o-nofaq-20260916/authoring/authoring-manifest.json",
+    "upstream_sha256": "46012e44e0fa8d736e6761c388451320f5cdd31d5aee3e5cd519fb9d7438c2b3"
+  },
+  "run-manifest": {
+    "change_budget": {
+      "author_prompt_bundle": "configs/prompts/exp3_author_prompt_v1.json",
+      "authoring_max_modified_lines": 500,
+      "authoring_max_rounds": 3,
+      "authoring_policy": "configs/authoring_policy_exp3_ollama.yaml",
+      "lane_max_candidates": {
+        "combined_per_lane": 20,
+        "single_lane": 60
+      },
+      "max_approved_patches": 60,
+      "max_attempts_per_task": 1,
+      "max_candidates": 200,
+      "max_input_tokens": 2400000,
+      "max_model_runtime_ms": 7200000,
+      "max_modified_lines_per_patch": 120,
+      "max_output_tokens": 480000,
+      "max_selected_candidates_per_condition": 200,
+      "max_total_tokens": 2880000,
+      "max_wall_seconds_per_condition": 10800,
+      "selection_config": "configs/selection_config_exp1b.yaml",
+      "token_budget": "configs/budgets/exp1b_condition.yaml",
+      "workflow_config_name": "exp1o_nofaq_seed_{seed}.yaml"
+    },
+    "config_sha256": "8aaaef3cc7e2e983cdaead78f48a4fbadaf604930200c41359f25917160b53dd",
+    "experiment_id": "E-EXP1o-argo-nofaq-v1",
+    "model": {
+      "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+      "name": "qwen3:14b",
+      "quantization": "Q4_K_M"
+    },
+    "retrieval_arena": {
+      "commit": "0015ea4236a47888f177e6e34df1778f1f363c8c",
+      "corpus_exclude_policy": "cikm_faq_pattern_v1",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+      "image": "sha256:0671633cdd38ce3fa80ffb65f32cd426a75c9fcc7bd87f594d9e691dd52c3d3d",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s047_image_receipt.json",
+      "navigation": {
+        "conditions": [
+          "baseline",
+          "oracle_support_lightweight",
+          "oracle_support_specificity",
+          "oracle_support_structural_full",
+          "oracle_support_combined"
+        ],
+        "provider": {
+          "answer_policy": "agent_answer_v1",
+          "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_llm_guided_search",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8
+        },
+        "seeds": [
+          391960843
+        ]
+      },
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "providers": {
+        "flat": {
+          "answer_policy": "best_passage_v1",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_lexical_topk"
+        },
+        "graph": {
+          "answer_policy": "best_passage_v1",
+          "graph_expansion_hops": 1,
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_graph_ranked_expand",
+          "neighbor_budget": 2,
+          "seed_top_k": 3
+        }
+      },
+      "search_navigation": {
+        "conditions": [
+          "baseline",
+          "oracle_support_specificity",
+          "oracle_support_combined"
+        ],
+        "providers": {
+          "links": {
+            "answer_policy": "agent_answer_v1",
+            "follow_links": true,
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:2d1494c7f72f6046a2ffb05d6b75f96cbce7a6f22e5a9b277cd2e56bd33161d2",
+            "max_context_chars_per_doc": 1500,
+            "model_call_budget": 12,
+            "model_policy": {
+              "backend": "ollama",
+              "context_window_tokens": 8192,
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "endpoint": "http://host.docker.internal:11434",
+              "max_attempts": 1,
+              "max_output_tokens": 1024,
+              "model": "qwen3:14b",
+              "seed": 391960843,
+              "temperature": 0.2,
+              "thinking": false,
+              "timeout_seconds": 300,
+              "top_p": 0.9
+            },
+            "name": "rag_repo_search_agent",
+            "page_char_limit": 12000,
+            "page_visit_budget": 8,
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3
+          }
+        },
+        "seeds": [
+          391960843
+        ]
+      },
+      "tree": "7ebeb298366eb6e161d0606a7bba34d63957e6d8"
+    },
+    "schema_version": "docspectra.direct_exp1_run.v1",
+    "source_commit": "42d66f783748dba07db1e619c8fd24b81f42d151",
+    "source_derivation": {
+      "base_commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+      "base_docs_tree": "ccf648d676ed76f865c1bd23c735bba05edbb5d7",
+      "derived_commit": "42d66f783748dba07db1e619c8fd24b81f42d151",
+      "derived_docs_tree": "becb41cdb9ee4d056f870615c9596944b8a9abc5",
+      "derived_tree": "5b2b304580d51748c69179bc8be242b0c8680249",
+      "kind": "path_removal_v1",
+      "removed_paths": [
+        "docs/developer-guide/faq.md",
+        "docs/faq.md"
+      ],
+      "rule": "cikm_faq_pattern_v1",
+      "verification": "git_diff_name_status_exact"
+    },
+    "upstream": "exp1-direct/campaign-exp1o-nofaq-20260916/run-manifest.json",
+    "upstream_sha256": "ecb5af446f8629ad6e3224e2dbdaa7e277f19bada1b78ae9cbc21e71a56751bf"
+  }
+}

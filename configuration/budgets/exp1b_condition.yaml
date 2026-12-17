@@ -1,0 +1,13 @@
+schema_version: docspectra.observability_budget_policy.v1
+policy_id: exp1b_condition_budget_v1
+policy_version: "1.0.0"
+max_input_tokens: 2400000
+max_output_tokens: 480000
+max_total_tokens: 2880000
+max_estimated_cost_usd: 0.0
+max_model_runtime_ms: 7200000.0
+max_attempts_per_task: 1
+input_cost_per_million_usd:
+  ollama: 0.0
+output_cost_per_million_usd:
+  ollama: 0.0

@@ -1,0 +1,352 @@
+{
+  "authoring-manifest": {
+    "conditions": [
+      "baseline",
+      "link_mention_rule",
+      "link_mention_model",
+      "prose_mention_model"
+    ],
+    "experiment_id": "E-EXP4-argo-historical-v1",
+    "schema_version": "docspectra.direct_exp1_authoring.v1",
+    "seeds": [
+      391960843,
+      864949252,
+      1477285248
+    ],
+    "snapshots": [
+      {
+        "candidate_commit": "9db5ed19e06caf54abc13f098401abfebf82fd36",
+        "candidate_manifest_sha256": "a9c7e17bf51afca881c7020b1445ad0c449f6ed8b62138f95feddc3b0b5d9e19",
+        "candidate_tree": "41d1a3f93007ae672af67717fd72729fdf398d01",
+        "condition": "baseline",
+        "execution_id": "E-EXP4-argo-historical-v1-391960843-baseline",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "47fc8496ba13a0f670fc7125f9e9c56ed3ec63ad",
+        "candidate_manifest_sha256": "d2cb3521481e83a366436a6ee7701233d422a68006cab6f8ef2d68f367e3efae",
+        "candidate_tree": "dfc54bd8a25c1171cdcba79625d002001a021e93",
+        "condition": "link_mention_rule",
+        "execution_id": "E-EXP4-argo-historical-v1-391960843-link_mention_rule",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "4d60fb0e4f61295d11f81a04c18a29cf26fd07e9",
+        "candidate_manifest_sha256": "247f0a20d522c7f91adbff34a5f5d563e6e6ef8e628fedc0049c485766ceb0b8",
+        "candidate_tree": "eafb32742d58ccdc89f11ac2dd488944eed8c9d9",
+        "condition": "link_mention_model",
+        "execution_id": "E-EXP4-argo-historical-v1-391960843-link_mention_model",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "b984f55bd3538ac0ddfec0735f033fb51be7f05e",
+        "candidate_manifest_sha256": "93c9d00d61bbd3938286a76c82f89612a21abba6e7cb24d672fca56287d33d79",
+        "candidate_tree": "c20c0f04537c45d8a28f048697704b87a1faf969",
+        "condition": "prose_mention_model",
+        "execution_id": "E-EXP4-argo-historical-v1-391960843-prose_mention_model",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "9db5ed19e06caf54abc13f098401abfebf82fd36",
+        "candidate_manifest_sha256": "0e49bfa9f15473f9270309c9c6c195de80cfbc524782644e7875710c677cb014",
+        "candidate_tree": "41d1a3f93007ae672af67717fd72729fdf398d01",
+        "condition": "baseline",
+        "execution_id": "E-EXP4-argo-historical-v1-864949252-baseline",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "7560baa0bb38ecb6d1e8637a5b7f3694e343f8c3",
+        "candidate_manifest_sha256": "4b941a3e4dc42934dbcd521062d30478863528874753b0ad6e62c6eb5242ef04",
+        "candidate_tree": "dfc54bd8a25c1171cdcba79625d002001a021e93",
+        "condition": "link_mention_rule",
+        "execution_id": "E-EXP4-argo-historical-v1-864949252-link_mention_rule",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "6eb45d8e10d511c87f24c5d749cf6e89efa7671f",
+        "candidate_manifest_sha256": "6f7c6e217fc2051db0a49609ffecb3026534012ef5fc41388312000c4d6b8eb3",
+        "candidate_tree": "6d6ec2cc066007a5573f0ea50cc4b194d2f8371b",
+        "condition": "link_mention_model",
+        "execution_id": "E-EXP4-argo-historical-v1-864949252-link_mention_model",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "dfb0055b2810edc919f91d2c29ff94acfefbcbdf",
+        "candidate_manifest_sha256": "5f585a35c15b3c0306fdf3bf72c58b1d754b778302aea12b19b94258f53040b9",
+        "candidate_tree": "c6f205433affd7a1554342bb8520df7a5aed0e70",
+        "condition": "prose_mention_model",
+        "execution_id": "E-EXP4-argo-historical-v1-864949252-prose_mention_model",
+        "failure_code": null,
+        "seed": 864949252,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "9db5ed19e06caf54abc13f098401abfebf82fd36",
+        "candidate_manifest_sha256": "80d2b2e7c3a73a478a67bf859fe2a8e7b0781000ec96958be608fe0bbd594f5f",
+        "candidate_tree": "41d1a3f93007ae672af67717fd72729fdf398d01",
+        "condition": "baseline",
+        "execution_id": "E-EXP4-argo-historical-v1-1477285248-baseline",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "a07c697ca46c9e3a042d25e9e2fca9836a9f7539",
+        "candidate_manifest_sha256": "feb90db6aead279d25d78402628a6003dcf299a3fb346a3fe98501cba77fabf7",
+        "candidate_tree": "dfc54bd8a25c1171cdcba79625d002001a021e93",
+        "condition": "link_mention_rule",
+        "execution_id": "E-EXP4-argo-historical-v1-1477285248-link_mention_rule",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "fbae46d5b016f012ba9172db0d45995630bf218b",
+        "candidate_manifest_sha256": "cc301bf7a05d551af00b4bdbca821aeb0b2d7c0a04b4f41452c0aa0147e73ee0",
+        "candidate_tree": "6d6ec2cc066007a5573f0ea50cc4b194d2f8371b",
+        "condition": "link_mention_model",
+        "execution_id": "E-EXP4-argo-historical-v1-1477285248-link_mention_model",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "10bdf1dcbb266b921ec5fe804fea2f6c81a90808",
+        "candidate_manifest_sha256": "b50280e1175bac7233776e290e764ddef404cfc77a0026ea5925fe651efe5c0e",
+        "candidate_tree": "46cb89946a37ed57f122645169fdb054631c161b",
+        "condition": "prose_mention_model",
+        "execution_id": "E-EXP4-argo-historical-v1-1477285248-prose_mention_model",
+        "failure_code": null,
+        "seed": 1477285248,
+        "state": "completed"
+      }
+    ],
+    "source_commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+    "upstream": "exp1-direct/campaign-exp4-20260915/authoring/authoring-manifest.json",
+    "upstream_sha256": "a33a095998770326441e2b4de8e4ad0cfcb65b4603e92c2139890f0277fed416"
+  },
+  "run-manifest": {
+    "change_budget": {
+      "authoring_max_modified_lines": 500,
+      "authoring_max_rounds": 3,
+      "lane_max_candidates": {
+        "combined_per_lane": 20,
+        "single_lane": 60
+      },
+      "max_approved_patches": 60,
+      "max_attempts_per_task": 1,
+      "max_candidates": 200,
+      "max_input_tokens": 2400000,
+      "max_model_runtime_ms": 7200000,
+      "max_modified_lines_per_patch": 120,
+      "max_output_tokens": 480000,
+      "max_selected_candidates_per_condition": 200,
+      "max_total_tokens": 2880000,
+      "max_wall_seconds_per_condition": 10800,
+      "selection_config": "configs/selection_config_exp1b.yaml",
+      "token_budget": "configs/budgets/exp1b_condition.yaml",
+      "workflow_config_name": "exp4_{condition}_seed_{seed}.yaml"
+    },
+    "config_sha256": "ff19951ab9a95ca67280dcca689ef3bbc198c5c1a76c65aaf3f9718c03c65298",
+    "experiment_id": "E-EXP4-argo-historical-v1",
+    "model": {
+      "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+      "name": "qwen3:14b",
+      "quantization": "Q4_K_M"
+    },
+    "retrieval_arena": {
+      "commit": "2f5f6b87efb38de6c9ac486a615664b35b9702fe",
+      "corpus_exclude_policy": "cikm_faq_pattern_v1",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+      "image": "sha256:4fe5dbad38c2f8b6b57e069a2f6401a4ce30046def5761d702c77de4ce2679ae",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s046b_image_receipt.json",
+      "navigation": {
+        "conditions": [
+          "baseline",
+          "link_mention_rule",
+          "link_mention_model",
+          "prose_mention_model"
+        ],
+        "provider": {
+          "answer_policy": "agent_answer_v1",
+          "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_llm_guided_search",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8
+        },
+        "seeds": [
+          391960843,
+          864949252,
+          1477285248
+        ]
+      },
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "providers": {
+        "flat": {
+          "answer_policy": "best_passage_v1",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_lexical_topk"
+        },
+        "graph": {
+          "answer_policy": "best_passage_v1",
+          "graph_expansion_hops": 1,
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_graph_ranked_expand",
+          "neighbor_budget": 2,
+          "seed_top_k": 3
+        }
+      },
+      "search_navigation": {
+        "conditions": [
+          "baseline",
+          "link_mention_rule",
+          "link_mention_model",
+          "prose_mention_model"
+        ],
+        "providers": {
+          "links": {
+            "answer_policy": "agent_answer_v1",
+            "follow_links": true,
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+            "landing_policy": "tokenised_content_words_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_call_budget": 12,
+            "model_policy": {
+              "backend": "ollama",
+              "context_window_tokens": 8192,
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "endpoint": "http://host.docker.internal:11434",
+              "max_attempts": 1,
+              "max_output_tokens": 1024,
+              "model": "qwen3:14b",
+              "seed": 391960843,
+              "temperature": 0.2,
+              "thinking": false,
+              "timeout_seconds": 300,
+              "top_p": 0.9
+            },
+            "name": "rag_repo_search_agent",
+            "page_char_limit": 12000,
+            "page_visit_budget": 8,
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3
+          },
+          "nolinks": {
+            "answer_policy": "agent_answer_v1",
+            "follow_links": false,
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+            "landing_policy": "tokenised_content_words_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_call_budget": 12,
+            "model_policy": {
+              "backend": "ollama",
+              "context_window_tokens": 8192,
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "endpoint": "http://host.docker.internal:11434",
+              "max_attempts": 1,
+              "max_output_tokens": 1024,
+              "model": "qwen3:14b",
+              "seed": 391960843,
+              "temperature": 0.2,
+              "thinking": false,
+              "timeout_seconds": 300,
+              "top_p": 0.9
+            },
+            "name": "rag_repo_search_agent_nolinks",
+            "page_char_limit": 12000,
+            "page_visit_budget": 8,
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3
+          }
+        },
+        "seeds": [
+          391960843,
+          864949252,
+          1477285248
+        ]
+      },
+      "search_navigation_sensitivity": {
+        "conditions": [
+          "baseline",
+          "link_mention_rule",
+          "link_mention_model",
+          "prose_mention_model"
+        ],
+        "providers": {
+          "links": {
+            "answer_policy": "agent_answer_v1",
+            "follow_links": true,
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+            "landing_policy": "tokenised_content_words_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_call_budget": 20,
+            "model_policy": {
+              "backend": "ollama",
+              "context_window_tokens": 8192,
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "endpoint": "http://host.docker.internal:11434",
+              "max_attempts": 1,
+              "max_output_tokens": 1024,
+              "model": "qwen3:14b",
+              "seed": 391960843,
+              "temperature": 0.2,
+              "thinking": false,
+              "timeout_seconds": 300,
+              "top_p": 0.9
+            },
+            "name": "rag_repo_search_agent",
+            "page_char_limit": 12000,
+            "page_visit_budget": 12,
+            "search_budget": 6,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3
+          }
+        },
+        "seeds": [
+          391960843
+        ],
+        "suffix": "loose"
+      },
+      "tree": "6dacbe431e4edf1663a45ce679890bc97ba3adbb"
+    },
+    "schema_version": "docspectra.direct_exp1_run.v1",
+    "source_commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+    "upstream": "exp1-direct/campaign-exp4-20260915/run-manifest.json",
+    "upstream_sha256": "ce96d266ad14ba31430894d2d5165ce40b48ad4b22cb69d659a246ea243fa7d5"
+  }
+}

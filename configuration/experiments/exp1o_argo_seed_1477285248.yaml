@@ -1,0 +1,62 @@
+schema_version: docspectra.workflow_conformance_config.v1
+workflow_id: EXP1o-oracle-ceiling-argo-historical-v1
+workflow_version: "1.0.0"
+run_id: exp1o-argo-seed-1477285248
+development_only: true
+source_fixture: ../../tests/fixtures/markdown_corpus
+docs_root: .
+created_at: "2026-07-28T22:02:00-07:00"
+conditions:
+  - baseline
+  - lightweight_only
+  - structural_full
+  - specificity_only
+  - combined
+  - frontier_direct
+  - structural_topology_only
+metric_config_full: ../metric_config.example.yaml
+metric_config_topology_only: ../structural_topology_only.yaml
+rule_catalog: ../rule_catalog.yaml
+selection_config: ../selection_config_exp1b.yaml
+researcher_config: ../researcher_policy.yaml
+authoring_config: ../authoring_policy_exp3_ollama.yaml
+action_space: in_place_v1
+frontier_direct_config: ../frontier_direct.yaml
+lane_configs:
+  lightweight_only: ../lane_exp1b_lightweight.yaml
+  structural_full: ../lane_exp1b_structural_full.yaml
+  specificity_only: ../lane_exp1b_specificity.yaml
+  combined: ../lane_exp1b_combined.yaml
+  structural_topology_only: ../lane_exp1b_structural_topology_only.yaml
+observability_budget: ../observability_budget_exp1b.yaml
+personal_profile: ../profiles/personal_hybrid.yaml
+workflow_model_policy: ../inference_policies/s019d_qwen3_14b_seed_1477285248.yaml
+inference_model_policy: ../inference_policies/personal_hybrid_stub.yaml
+inference_budget: ../budgets/exp1b_condition.yaml
+inference_prompt: S019d uses the governed lane adapter; no extra pilot call.
+inference_estimated_input_tokens: 16
+inference_max_output_tokens: 32
+max_approved_patches: 60
+metadata:
+  corpus_role: development_pilot_only_not_registered
+  source_repo_url: https://github.com/argoproj/argo-cd
+  source_commit: f8707f822736352ae557a2a3bd6589666b88402b
+  source_docs_path: docs
+  paired_seed: 1477285248
+  seed_ordinal: 2
+  seed_derivation_namespace: DocSpectra|S019d|corrected-whitespace-identity|Argo-development-pilot|seed-v1
+  seed_derivation_hash: 580d95805effe826adf9a2281bffffc45502455949ae5d13d08636ea74205a62
+  adaptive_extension: false
+  predecessor_pilots: S019-argo-development-pilot,S019b-argo-development-pilot,S019c-corrected-indexed-application-argo-development-pilot
+  correction_scope: pre_s019d_normalized_patch_and_observed_identity
+  patch_whitespace_policy_id: model-added-trailing-horizontal-whitespace-v1
+  observed_model_digest: sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8
+  preregistration_context_commit: 1103a6b95f818b78703bde51e7b67b15a8b310c9
+  pre_s019d_implementation_commit: 4683bde79484606d0f78823bd932b79208fb53f2
+  pre_s019d_context_commit: eab3edfe5d9680094e5384ba15a88c402ed9d282
+  readiness_manifest_hash: e5526d15dda7d0cea8d94297276f0306f1e5f12924c3a17f1804d8414cd84211
+  immutable_evaluator_policy_hash: 085820e3ff74e4883964a8dd15b98618e388d88452fa69ace6894fb39066d8e2
+  retained_baseline_lock_hash: 2cbbbad151bd9ac1cd7ec810b02b1dc0da73fcd982e343b72cc18e4f19d4f213
+  max_selected_candidates_per_condition: 200
+  max_modified_lines_per_patch: 120
+  max_wall_seconds_per_condition: 10800

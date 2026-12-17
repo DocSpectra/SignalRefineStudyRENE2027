@@ -1,0 +1,287 @@
+{
+  "authoring-manifest": {
+    "conditions": [
+      "baseline",
+      "lightweight_only",
+      "random_selection_control"
+    ],
+    "experiment_id": "E-EXP2L-vscode-historical-v1",
+    "schema_version": "docspectra.direct_exp1_authoring.v1",
+    "seeds": [
+      391960843,
+      864949252,
+      1477285248
+    ],
+    "snapshots": [
+      {
+        "candidate_commit": "beae4b074884d86be02506037d33a961489559a5",
+        "candidate_manifest_sha256": "d24c00377657bbf11d3dbf9a5c55015ce7e2c478560e2192936980d0116ee4e8",
+        "candidate_tree": "e80129c46d89282de09990d4efaaf3c37b6306b9",
+        "condition": "baseline",
+        "execution_id": "E-EXP2L-vscode-historical-v1-391960843-baseline",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "c6e8ee8e72964782c9eb1fb7a457cbb4b0cb75bb",
+        "candidate_manifest_sha256": "f56c696fd84fb8dbb4bc3034704714efced25f111e6f702dec15c5af26c9b9e2",
+        "candidate_tree": "36e0ad7e14c4f71f8710b3bf52213bbe32cce3b3",
+        "condition": "lightweight_only",
+        "execution_id": "E-EXP2L-vscode-historical-v1-391960843-lightweight_only",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": "9a7f4e44f7be61e6ad52d870b50a6d3f17ff421f",
+        "candidate_manifest_sha256": "bcecdaa47200d557a0c5f8d4ea3808c6f02d5ab76f58cb15bb49a781e7cdb360",
+        "candidate_tree": "15d906c4b11318ace25176b451b93d3780a384fb",
+        "condition": "random_selection_control",
+        "execution_id": "E-EXP2L-vscode-historical-v1-391960843-random_selection_control",
+        "failure_code": null,
+        "seed": 391960843,
+        "state": "completed"
+      },
+      {
+        "candidate_commit": null,
+        "candidate_manifest_sha256": null,
+        "candidate_tree": null,
+        "condition": "baseline",
+        "execution_id": "E-EXP2L-vscode-historical-v1-864949252-baseline",
+        "failure_code": "slot_deferred:seed_not_selected",
+        "seed": 864949252,
+        "state": "failed"
+      },
+      {
+        "candidate_commit": null,
+        "candidate_manifest_sha256": null,
+        "candidate_tree": null,
+        "condition": "lightweight_only",
+        "execution_id": "E-EXP2L-vscode-historical-v1-864949252-lightweight_only",
+        "failure_code": "slot_deferred:seed_not_selected",
+        "seed": 864949252,
+        "state": "failed"
+      },
+      {
+        "candidate_commit": null,
+        "candidate_manifest_sha256": null,
+        "candidate_tree": null,
+        "condition": "random_selection_control",
+        "execution_id": "E-EXP2L-vscode-historical-v1-864949252-random_selection_control",
+        "failure_code": "slot_deferred:seed_not_selected",
+        "seed": 864949252,
+        "state": "failed"
+      },
+      {
+        "candidate_commit": null,
+        "candidate_manifest_sha256": null,
+        "candidate_tree": null,
+        "condition": "baseline",
+        "execution_id": "E-EXP2L-vscode-historical-v1-1477285248-baseline",
+        "failure_code": "slot_deferred:seed_not_selected",
+        "seed": 1477285248,
+        "state": "failed"
+      },
+      {
+        "candidate_commit": null,
+        "candidate_manifest_sha256": null,
+        "candidate_tree": null,
+        "condition": "lightweight_only",
+        "execution_id": "E-EXP2L-vscode-historical-v1-1477285248-lightweight_only",
+        "failure_code": "slot_deferred:seed_not_selected",
+        "seed": 1477285248,
+        "state": "failed"
+      },
+      {
+        "candidate_commit": null,
+        "candidate_manifest_sha256": null,
+        "candidate_tree": null,
+        "condition": "random_selection_control",
+        "execution_id": "E-EXP2L-vscode-historical-v1-1477285248-random_selection_control",
+        "failure_code": "slot_deferred:seed_not_selected",
+        "seed": 1477285248,
+        "state": "failed"
+      }
+    ],
+    "source_commit": "136b836f6223f6931b717911efc3e0b7764f2fff",
+    "upstream": "saner2027-direct/campaign-vscode-20260918/authoring/authoring-manifest.json",
+    "upstream_sha256": "e7614c8cabc740779399ba645d854c0c356d2e6281cf172c22228229010a6098"
+  },
+  "run-manifest": {
+    "change_budget": {
+      "author_prompt_bundle": "configs/prompts/exp3_author_prompt_v1.json",
+      "authoring_max_modified_lines": 500,
+      "authoring_max_rounds": 3,
+      "authoring_policy": "configs/authoring_policy_exp3_ollama.yaml",
+      "lane_max_candidates": {
+        "single_lane": 200
+      },
+      "max_approved_patches": 200,
+      "max_attempts_per_task": 1,
+      "max_candidates": 200,
+      "max_input_tokens": 2400000,
+      "max_model_runtime_ms": 14400000,
+      "max_modified_lines_per_patch": 120,
+      "max_output_tokens": 480000,
+      "max_selected_candidates_per_condition": 200,
+      "max_total_tokens": 2880000,
+      "max_wall_seconds_per_condition": 21600,
+      "selection_config": "configs/selection_config_exp1b.yaml",
+      "token_budget": "configs/budgets/exp2l_condition.yaml",
+      "workflow_config_name": "exp2l_vscode_seed_{seed}.yaml"
+    },
+    "config_sha256": "540100cec68619942eefb1e21a39dfa7d81155ad7aa35a8720e578742240209f",
+    "experiment_id": "E-EXP2L-vscode-historical-v1",
+    "model": {
+      "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+      "name": "qwen3:14b",
+      "quantization": "Q4_K_M"
+    },
+    "retrieval_arena": {
+      "commit": "58274f0ab67fa51b0957df8b783c93446ace1d2b",
+      "corpus_exclude_policy": "cikm_faq_pattern_v2",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+      "image": "sha256:e8f7ce0f4e87490146431057ab0495689082ea938bdf1635c65878fcfaf84015",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s023_image_receipt.json",
+      "navigation": {
+        "conditions": [
+          "baseline",
+          "lightweight_only",
+          "random_selection_control"
+        ],
+        "provider": {
+          "answer_policy": "agent_answer_v1",
+          "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+          "max_context_chars_per_doc": 1500,
+          "model_call_budget": 12,
+          "model_policy": {
+            "backend": "ollama",
+            "context_window_tokens": 8192,
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "endpoint": "http://host.docker.internal:11434",
+            "max_attempts": 1,
+            "max_output_tokens": 1024,
+            "model": "qwen3:14b",
+            "seed": 391960843,
+            "temperature": 0.2,
+            "thinking": false,
+            "timeout_seconds": 300,
+            "top_p": 0.9
+          },
+          "name": "rag_llm_guided_search",
+          "page_char_limit": 12000,
+          "page_visit_budget": 8
+        },
+        "seeds": [
+          391960843
+        ]
+      },
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "providers": {
+        "flat": {
+          "answer_policy": "best_passage_v1",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_lexical_topk"
+        },
+        "graph": {
+          "answer_policy": "best_passage_v1",
+          "graph_expansion_hops": 1,
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "max_context_chars_per_doc": 1500,
+          "name": "rag_graph_ranked_expand",
+          "neighbor_budget": 2,
+          "seed_top_k": 3
+        }
+      },
+      "search_navigation": {
+        "conditions": [
+          "baseline",
+          "lightweight_only",
+          "random_selection_control"
+        ],
+        "providers": {
+          "links": {
+            "answer_policy": "agent_answer_v1",
+            "follow_links": true,
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+            "landing_policy": "tokenised_content_words_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_call_budget": 12,
+            "model_policy": {
+              "backend": "ollama",
+              "context_window_tokens": 8192,
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "endpoint": "http://host.docker.internal:11434",
+              "max_attempts": 1,
+              "max_output_tokens": 1024,
+              "model": "qwen3:14b",
+              "seed": 391960843,
+              "temperature": 0.2,
+              "thinking": false,
+              "timeout_seconds": 300,
+              "top_p": 0.9
+            },
+            "name": "rag_repo_search_agent",
+            "page_char_limit": 12000,
+            "page_visit_budget": 8,
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3
+          },
+          "nolinks": {
+            "answer_policy": "agent_answer_v1",
+            "follow_links": false,
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+            "landing_policy": "tokenised_content_words_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_call_budget": 12,
+            "model_policy": {
+              "backend": "ollama",
+              "context_window_tokens": 8192,
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "endpoint": "http://host.docker.internal:11434",
+              "max_attempts": 1,
+              "max_output_tokens": 1024,
+              "model": "qwen3:14b",
+              "seed": 391960843,
+              "temperature": 0.2,
+              "thinking": false,
+              "timeout_seconds": 300,
+              "top_p": 0.9
+            },
+            "name": "rag_repo_search_agent_nolinks",
+            "page_char_limit": 12000,
+            "page_visit_budget": 8,
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3
+          }
+        },
+        "seeds": [
+          391960843
+        ]
+      },
+      "tree": "2ced1a5a1ec4ddc7858c3451ef0b672b3e399aed"
+    },
+    "schema_version": "docspectra.direct_exp1_run.v1",
+    "source_commit": "136b836f6223f6931b717911efc3e0b7764f2fff",
+    "source_derivation": {
+      "base_commit": "8f89278b1fbe4ee0b8a69cd6103f0668d569a9e1",
+      "base_docs_tree": "6aa56f66124cb6b32e531f6b7af48b0355009325",
+      "derived_commit": "136b836f6223f6931b717911efc3e0b7764f2fff",
+      "derived_docs_tree": "84512357a52f0eccf469d09570f833690d162ef3",
+      "derived_tree": "84512357a52f0eccf469d09570f833690d162ef3",
+      "kind": "path_removal_v1",
+      "removed_paths": [
+        ".gitattributes"
+      ],
+      "rule": "lfs_filter_attributes_v1",
+      "verification": "git_diff_name_status_exact"
+    },
+    "upstream": "saner2027-direct/campaign-vscode-20260918/run-manifest.json",
+    "upstream_sha256": "832d3c6644938ba8920419a42347d554fb5457e8db86a9294d136a4086b7087b"
+  }
+}

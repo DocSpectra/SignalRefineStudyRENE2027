@@ -1,0 +1,596 @@
+{
+  "schema_version": "docspectra.exp1_argo_historical.v1",
+  "experiment_id": "E-EXP1o-argo-historical-v1",
+  "action_space": "in_place_v1",
+  "oracle": {
+    "candidate_filter": "support_documents_v1",
+    "leakage": "evaluator_target_ids"
+  },
+  "corpus_id": "argo_cd_docs",
+  "upstream_commit": "f8707f822736352ae557a2a3bd6589666b88402b",
+  "upstream_tree": "983f8e2b0a989564919eb9f44503fedbfd291043",
+  "upstream_docs_tree": "ccf648d676ed76f865c1bd23c735bba05edbb5d7",
+  "source_package": "validation/exp1-argo-v2-20260905/output/source-package/1105bd24ece8d85aaaa9f2980d44033d5a69fa5015274f4f780137ecf6e7400d.tar",
+  "source_receipt": "validation/exp1-argo-v2-20260905/output/source-package/8061a6e9704a5b0b27914dd07a2e726ca10452658fd619ab29017cbb5a8f1a07.source.json",
+  "retained_evaluator_carrier": "validation/e-exp1-prelaunch-owner/carrier",
+  "retrieval_arena": {
+    "commit": "58274f0ab67fa51b0957df8b783c93446ace1d2b",
+    "tree": "2ced1a5a1ec4ddc7858c3451ef0b672b3e399aed",
+    "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+    "image": "sha256:e8f7ce0f4e87490146431057ab0495689082ea938bdf1635c65878fcfaf84015",
+    "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+    "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s023_image_receipt.json",
+    "providers": {
+      "flat": {
+        "name": "rag_lexical_topk",
+        "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+        "answer_policy": "best_passage_v1",
+        "max_context_chars_per_doc": 1500
+      },
+      "graph": {
+        "name": "rag_graph_ranked_expand",
+        "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+        "answer_policy": "best_passage_v1",
+        "max_context_chars_per_doc": 1500,
+        "graph_expansion_hops": 1,
+        "seed_top_k": 3,
+        "neighbor_budget": 2
+      }
+    },
+    "navigation": {
+      "seeds": [
+        391960843
+      ],
+      "conditions": [
+        "baseline",
+        "oracle_support_lightweight",
+        "oracle_support_specificity",
+        "oracle_support_structural_full",
+        "oracle_support_combined"
+      ],
+      "provider": {
+        "name": "rag_llm_guided_search",
+        "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+        "answer_policy": "agent_answer_v1",
+        "max_context_chars_per_doc": 1500,
+        "model_policy": {
+          "backend": "ollama",
+          "model": "qwen3:14b",
+          "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+          "temperature": 0.2,
+          "top_p": 0.9,
+          "seed": 391960843,
+          "context_window_tokens": 8192,
+          "max_output_tokens": 1024,
+          "timeout_seconds": 300,
+          "max_attempts": 1,
+          "endpoint": "http://host.docker.internal:11434",
+          "thinking": false
+        },
+        "page_visit_budget": 8,
+        "model_call_budget": 12,
+        "page_char_limit": 12000
+      }
+    },
+    "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+    "corpus_exclude_policy": "cikm_faq_pattern_v1",
+    "search_navigation": {
+      "seeds": [
+        391960843
+      ],
+      "conditions": [
+        "baseline",
+        "oracle_support_specificity",
+        "oracle_support_combined"
+      ],
+      "providers": {
+        "links": {
+          "name": "rag_repo_search_agent",
+          "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+          "answer_policy": "agent_answer_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_policy": {
+            "backend": "ollama",
+            "model": "qwen3:14b",
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "temperature": 0.2,
+            "top_p": 0.9,
+            "seed": 391960843,
+            "context_window_tokens": 8192,
+            "max_output_tokens": 1024,
+            "timeout_seconds": 300,
+            "max_attempts": 1,
+            "endpoint": "http://host.docker.internal:11434",
+            "thinking": false
+          },
+          "search_budget": 3,
+          "search_hit_files": 10,
+          "search_hit_lines_per_file": 3,
+          "page_visit_budget": 8,
+          "model_call_budget": 12,
+          "page_char_limit": 12000,
+          "follow_links": true,
+          "landing_policy": "tokenised_content_words_v1"
+        }
+      }
+    }
+  },
+  "change_budget": {
+    "workflow_config_name": "exp1o_argo_seed_{seed}.yaml",
+    "selection_config": "configs/selection_config_exp1b.yaml",
+    "max_candidates": 200,
+    "max_selected_candidates_per_condition": 200,
+    "max_approved_patches": 60,
+    "max_modified_lines_per_patch": 120,
+    "authoring_policy": "configs/authoring_policy_exp3_ollama.yaml",
+    "authoring_max_modified_lines": 500,
+    "authoring_max_rounds": 3,
+    "token_budget": "configs/budgets/exp1b_condition.yaml",
+    "max_input_tokens": 2400000,
+    "max_output_tokens": 480000,
+    "max_total_tokens": 2880000,
+    "max_model_runtime_ms": 7200000,
+    "max_attempts_per_task": 1,
+    "max_wall_seconds_per_condition": 10800,
+    "lane_max_candidates": {
+      "single_lane": 60,
+      "combined_per_lane": 20
+    },
+    "author_prompt_bundle": "configs/prompts/exp3_author_prompt_v1.json"
+  },
+  "conditions": [
+    "baseline",
+    "oracle_support_lightweight",
+    "oracle_support_specificity",
+    "oracle_support_structural_full",
+    "oracle_support_combined"
+  ],
+  "seeds": [
+    391960843,
+    864949252,
+    1477285248
+  ],
+  "model": {
+    "name": "qwen3:14b",
+    "quantization": "Q4_K_M",
+    "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8"
+  },
+  "evaluation": {
+    "split_policy": "all_eligible_evaluator_only_v1",
+    "expected_counts": {
+      "development": 0,
+      "evaluator_only": 32,
+      "ineligible": 0
+    },
+    "interval_method": "descriptive_paired_no_interval_v1",
+    "confidence_interval": null,
+    "no_interval_reason": "single_support_group"
+  },
+  "campaign_deadline_seconds": 86400,
+  "retrieval_arena_history": [
+    {
+      "commit": "6bcf6d8fb67798bb37c3d5bc62be87ed0a1a7961",
+      "tree": "6a751a290981e56e8ec338a36232be738a588af9",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": "sha256:7ca3e5c3703aaca901371fc95c6a989c40244e746296821d3670deeb8b4dc5aa",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s024_image_receipt.json",
+      "provider_image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+      "answer_policy": "best_passage_v1"
+    },
+    {
+      "commit": "b531fbf0334a63d982fee62575eb70be4e10dd9a",
+      "tree": "16abfd62ee85e9c3f43242f434b911f209ffb3f5",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": "sha256:d1edeb01b0c3866c7c843e76d668577be76ac0b0d295dae1da9295e48d7899e2",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s025_image_receipt.json",
+      "providers": {
+        "flat": {
+          "name": "rag_lexical_topk",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500
+        },
+        "graph": {
+          "name": "rag_graph_ranked_expand",
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500,
+          "graph_expansion_hops": 1,
+          "seed_top_k": 3,
+          "neighbor_budget": 2
+        }
+      }
+    },
+    {
+      "commit": "f29a11c055d3a87e5d5bd4c891f08b65981efcd5",
+      "tree": "dd8e97efce5dd4fdae0402dba88e1de7452ab804",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": "sha256:84a4b1b6e6cd0f38209b58848acbb171c982af281ece5824096848b4b8a9d4a7",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s026_image_receipt.json",
+      "providers": {
+        "flat": {
+          "name": "rag_lexical_topk",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500
+        },
+        "graph": {
+          "name": "rag_graph_ranked_expand",
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500,
+          "graph_expansion_hops": 1,
+          "seed_top_k": 3,
+          "neighbor_budget": 2
+        }
+      }
+    },
+    {
+      "commit": "9b95cbcdf418b7e3dbcad9214a4f0aa78a3ade63",
+      "tree": "2f91d74a95e1928e291af8ffaeee6911272af85f",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": "sha256:bf70fecab06027a512ee7162911258d4e6895da2eca906c44d07b47f3c30944e",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s044_image_receipt.json",
+      "providers": {
+        "flat": {
+          "name": "rag_lexical_topk",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500
+        },
+        "graph": {
+          "name": "rag_graph_ranked_expand",
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500,
+          "graph_expansion_hops": 1,
+          "seed_top_k": 3,
+          "neighbor_budget": 2
+        }
+      },
+      "navigation": {
+        "seeds": [
+          391960843
+        ],
+        "conditions": [
+          "baseline",
+          "oracle_support_lightweight",
+          "oracle_support_specificity",
+          "oracle_support_structural_full",
+          "oracle_support_combined"
+        ],
+        "provider": {
+          "name": "rag_llm_guided_search",
+          "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+          "answer_policy": "agent_answer_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_policy": {
+            "backend": "ollama",
+            "model": "qwen3:14b",
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "temperature": 0.2,
+            "top_p": 0.9,
+            "seed": 391960843,
+            "context_window_tokens": 8192,
+            "max_output_tokens": 1024,
+            "timeout_seconds": 300,
+            "max_attempts": 1,
+            "endpoint": "http://host.docker.internal:11434",
+            "thinking": false
+          },
+          "page_visit_budget": 8,
+          "model_call_budget": 12,
+          "page_char_limit": 12000
+        }
+      },
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1"
+    },
+    {
+      "commit": "eb4bc1d1c825976d9cb3a467a4099d1712af7a7f",
+      "tree": "fb07fee17ccd5c6212ebafd051d9e30afd9adb1b",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": "sha256:7c70d90ceb9491edd91be3be6d63e79342af7b2f4f44110e600d83664d900210",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s046_image_receipt.json",
+      "providers": {
+        "flat": {
+          "name": "rag_lexical_topk",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500
+        },
+        "graph": {
+          "name": "rag_graph_ranked_expand",
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500,
+          "graph_expansion_hops": 1,
+          "seed_top_k": 3,
+          "neighbor_budget": 2
+        }
+      },
+      "navigation": {
+        "seeds": [
+          391960843
+        ],
+        "conditions": [
+          "baseline",
+          "oracle_support_lightweight",
+          "oracle_support_specificity",
+          "oracle_support_structural_full",
+          "oracle_support_combined"
+        ],
+        "provider": {
+          "name": "rag_llm_guided_search",
+          "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+          "answer_policy": "agent_answer_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_policy": {
+            "backend": "ollama",
+            "model": "qwen3:14b",
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "temperature": 0.2,
+            "top_p": 0.9,
+            "seed": 391960843,
+            "context_window_tokens": 8192,
+            "max_output_tokens": 1024,
+            "timeout_seconds": 300,
+            "max_attempts": 1,
+            "endpoint": "http://host.docker.internal:11434",
+            "thinking": false
+          },
+          "page_visit_budget": 8,
+          "model_call_budget": 12,
+          "page_char_limit": 12000
+        }
+      },
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+      "search_navigation": {
+        "seeds": [
+          391960843
+        ],
+        "conditions": [
+          "baseline",
+          "oracle_support_specificity",
+          "oracle_support_combined"
+        ],
+        "providers": {
+          "links": {
+            "name": "rag_repo_search_agent",
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:2d1494c7f72f6046a2ffb05d6b75f96cbce7a6f22e5a9b277cd2e56bd33161d2",
+            "answer_policy": "agent_answer_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_policy": {
+              "backend": "ollama",
+              "model": "qwen3:14b",
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "temperature": 0.2,
+              "top_p": 0.9,
+              "seed": 391960843,
+              "context_window_tokens": 8192,
+              "max_output_tokens": 1024,
+              "timeout_seconds": 300,
+              "max_attempts": 1,
+              "endpoint": "http://host.docker.internal:11434",
+              "thinking": false
+            },
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3,
+            "page_visit_budget": 8,
+            "model_call_budget": 12,
+            "page_char_limit": 12000,
+            "follow_links": true
+          }
+        }
+      }
+    },
+    {
+      "commit": "0015ea4236a47888f177e6e34df1778f1f363c8c",
+      "tree": "7ebeb298366eb6e161d0606a7bba34d63957e6d8",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": "sha256:0671633cdd38ce3fa80ffb65f32cd426a75c9fcc7bd87f594d9e691dd52c3d3d",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s047_image_receipt.json",
+      "providers": {
+        "flat": {
+          "name": "rag_lexical_topk",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500
+        },
+        "graph": {
+          "name": "rag_graph_ranked_expand",
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500,
+          "graph_expansion_hops": 1,
+          "seed_top_k": 3,
+          "neighbor_budget": 2
+        }
+      },
+      "navigation": {
+        "seeds": [
+          391960843
+        ],
+        "conditions": [
+          "baseline",
+          "oracle_support_lightweight",
+          "oracle_support_specificity",
+          "oracle_support_structural_full",
+          "oracle_support_combined"
+        ],
+        "provider": {
+          "name": "rag_llm_guided_search",
+          "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+          "answer_policy": "agent_answer_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_policy": {
+            "backend": "ollama",
+            "model": "qwen3:14b",
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "temperature": 0.2,
+            "top_p": 0.9,
+            "seed": 391960843,
+            "context_window_tokens": 8192,
+            "max_output_tokens": 1024,
+            "timeout_seconds": 300,
+            "max_attempts": 1,
+            "endpoint": "http://host.docker.internal:11434",
+            "thinking": false
+          },
+          "page_visit_budget": 8,
+          "model_call_budget": 12,
+          "page_char_limit": 12000
+        }
+      },
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+      "corpus_exclude_policy": "cikm_faq_pattern_v1",
+      "search_navigation": {
+        "seeds": [
+          391960843
+        ],
+        "conditions": [
+          "baseline",
+          "oracle_support_specificity",
+          "oracle_support_combined"
+        ],
+        "providers": {
+          "links": {
+            "name": "rag_repo_search_agent",
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:2d1494c7f72f6046a2ffb05d6b75f96cbce7a6f22e5a9b277cd2e56bd33161d2",
+            "answer_policy": "agent_answer_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_policy": {
+              "backend": "ollama",
+              "model": "qwen3:14b",
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "temperature": 0.2,
+              "top_p": 0.9,
+              "seed": 391960843,
+              "context_window_tokens": 8192,
+              "max_output_tokens": 1024,
+              "timeout_seconds": 300,
+              "max_attempts": 1,
+              "endpoint": "http://host.docker.internal:11434",
+              "thinking": false
+            },
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3,
+            "page_visit_budget": 8,
+            "model_call_budget": 12,
+            "page_char_limit": 12000,
+            "follow_links": true
+          }
+        }
+      }
+    },
+    {
+      "commit": "2f5f6b87efb38de6c9ac486a615664b35b9702fe",
+      "tree": "6dacbe431e4edf1663a45ce679890bc97ba3adbb",
+      "dependency_lock_sha256": "009e4e3c1f6bf70e33542f412e459dec0560ef7abe751be65591f59fcced34e2",
+      "image": "sha256:4fe5dbad38c2f8b6b57e069a2f6401a4ce30046def5761d702c77de4ce2679ae",
+      "operator_script": "git/RetrievalArena/scripts/run-verification.ps1",
+      "image_receipt": "git/DocSpectraCapstone/configs/experiments/ra_s046b_image_receipt.json",
+      "providers": {
+        "flat": {
+          "name": "rag_lexical_topk",
+          "image": "retrieval-arena/rag-lexical-topk@sha256:f2f5a80146491273ce67ad4d0d6c54bf14dfc521f9668a62e470416744eb18f2",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500
+        },
+        "graph": {
+          "name": "rag_graph_ranked_expand",
+          "image": "retrieval-arena/rag-graph-ranked-expand@sha256:f8ace4e954772119ed719159674e6a94ac5448a71ebd9a8ef29840c8fbe3697f",
+          "answer_policy": "best_passage_v1",
+          "max_context_chars_per_doc": 1500,
+          "graph_expansion_hops": 1,
+          "seed_top_k": 3,
+          "neighbor_budget": 2
+        }
+      },
+      "navigation": {
+        "seeds": [
+          391960843
+        ],
+        "conditions": [
+          "baseline",
+          "oracle_support_lightweight",
+          "oracle_support_specificity",
+          "oracle_support_structural_full",
+          "oracle_support_combined"
+        ],
+        "provider": {
+          "name": "rag_llm_guided_search",
+          "image": "retrieval-arena/rag-llm-guided-search@sha256:ea596dcf9b2948aa478e61393b0f4a137360562edeebf4a6894febe917114a78",
+          "answer_policy": "agent_answer_v1",
+          "max_context_chars_per_doc": 1500,
+          "model_policy": {
+            "backend": "ollama",
+            "model": "qwen3:14b",
+            "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+            "temperature": 0.2,
+            "top_p": 0.9,
+            "seed": 391960843,
+            "context_window_tokens": 8192,
+            "max_output_tokens": 1024,
+            "timeout_seconds": 300,
+            "max_attempts": 1,
+            "endpoint": "http://host.docker.internal:11434",
+            "thinking": false
+          },
+          "page_visit_budget": 8,
+          "model_call_budget": 12,
+          "page_char_limit": 12000
+        }
+      },
+      "document_id_policy": "cikm_flat_path_sha1_lower_v1",
+      "corpus_exclude_policy": "cikm_faq_pattern_v1",
+      "search_navigation": {
+        "seeds": [
+          391960843
+        ],
+        "conditions": [
+          "baseline",
+          "oracle_support_specificity",
+          "oracle_support_combined"
+        ],
+        "providers": {
+          "links": {
+            "name": "rag_repo_search_agent",
+            "image": "retrieval-arena/rag-repo-search-agent@sha256:cffb21db0852a6981fed2cba38c32cb54d03a033e28f420e5da69b18c73aab37",
+            "answer_policy": "agent_answer_v1",
+            "max_context_chars_per_doc": 1500,
+            "model_policy": {
+              "backend": "ollama",
+              "model": "qwen3:14b",
+              "digest": "sha256:bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+              "temperature": 0.2,
+              "top_p": 0.9,
+              "seed": 391960843,
+              "context_window_tokens": 8192,
+              "max_output_tokens": 1024,
+              "timeout_seconds": 300,
+              "max_attempts": 1,
+              "endpoint": "http://host.docker.internal:11434",
+              "thinking": false
+            },
+            "search_budget": 3,
+            "search_hit_files": 10,
+            "search_hit_lines_per_file": 3,
+            "page_visit_budget": 8,
+            "model_call_budget": 12,
+            "page_char_limit": 12000,
+            "follow_links": true,
+            "landing_policy": "tokenised_content_words_v1"
+          }
+        }
+      }
+    }
+  ]
+}
